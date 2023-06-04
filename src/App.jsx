@@ -1,13 +1,22 @@
 import { useState } from 'react'
-import './App.scss'
+import { BrowserRouter } from 'react-router-dom'
+import styles from './App.module.scss'
+import MyRouter from './Router'
+import Navigation from './components/Navigation/Navigation'
+import Footer from './components/Footer/Footer'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
-    <>
-      <h1>App works!</h1>
-    </>
+    <BrowserRouter>
+      <div className={styles.app}>
+        <Navigation />
+        <div className={styles.app_content}>
+          <MyRouter />
+          <Footer />
+        </div>
+      </div>
+    </BrowserRouter>
   )
 }
 
