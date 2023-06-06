@@ -4,5 +4,11 @@
   "about": "About",
   "appointment":"Appointment",
   "contact": "Contact",
-  "language": "Languages"
+  "language": "Languages",
+  "get_offre_btn": "Make an appointment with Said",
+  "slider_title": "Our identity",
+  "name": "Name",
+  "email": "Email",
+  "message": "Message",
+  "send": "SEND"
 }

@@ -1,0 +1,98 @@
+@import "../../scss/variables";
+
+.navlist {
+  position: fixed;
+  top: 0;
+  right: rem(-275);
+  width: rem(275);
+  height: 100vh;
+  background-color: #686767;
+  box-shadow: 0 0 rem(2) $dark2;
+  color: light;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(4, 1fr);
+  padding: rem(10);
+  $radius: rem(10);
+  border-top-left-radius: $radius;
+  border-bottom-left-radius: $radius;
+  z-index: 1010;
+  &_start {
+    position: relative;
+    button {
+      position: absolute;
+      top: rem(10);
+      right: rem(10);
+      width: rem(50);
+      height: rem(40);
+      border-radius: rem(10);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: rem(18);
+      border: none;
+      color: $dark;
+      background-color: #2e2d2d75;
+    }
+  }
+  &_middle_pages {
+    list-style-type: none;
+    font: {
+      size: rem(20);
+      weight: 500;
+    }
+    li {
+      margin-bottom: rem(2);
+      cursor: pointer;
+    }
+    a {
+      color: $light;
+      text-decoration: none;
+      text-shadow: 0 0 rem(2) $dark2;
+      cursor: pointer;
+      background-color: transparent !important;
+    }
+    .language {
+      position: relative;
+      ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        list-style-type: none;
+      }
+      &:hover {
+        ul {
+          display: block;
+        }
+      }
+    }
+  }
+  &_end {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    ul {
+      list-style-type: none;
+      display: flex;
+      justify-content: center;
+      li {
+        width: rem(30);
+        height: rem(30);
+        margin: rem(5);
+        overflow: hidden;
+        a {
+          position: relative;
+          color: $light;
+          width: 100%;
+          height: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: rem(20);
+        }
+      }
+    }
+  }
+}

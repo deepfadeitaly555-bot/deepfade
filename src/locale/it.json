@@ -4,5 +4,11 @@
   "about": "Informazioni",
   "appointment":"Appuntamento",
   "contact": "Contatto",
-  "language": "Lingue"
+  "language": "Lingue",
+  "get_offre_btn": "Fissa un appuntamento con Said",
+  "slider_title": "La nostra identità",
+  "name": "Nome",
+  "email": "E-mail",
+  "message": "Messaggio",
+  "send": "INVIA"
 }

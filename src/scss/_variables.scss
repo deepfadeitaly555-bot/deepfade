@@ -1,0 +1,15 @@
+@import "./mixins";
+
+// colors
+$dark: #000000;
+$dark2: #111111;
+$light: #ffffff;
+$gray: gray;
+$gray-trans: #8080809c;
+
+// grid >> 540px	720px	960px	1140px	1320px
+$sm: rem(540);
+$md: rem(720);
+$lg: rem(960);
+$xl: rem(1140);
+$xxl: rem(1320);

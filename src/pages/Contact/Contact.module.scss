@@ -1,0 +1,113 @@
+@import "../../scss/variables";
+
+.contact {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 1fr;
+  background-color: $dark2;
+  min-height: 100vh;
+  .contactInfo {
+    width: 100%;
+    height: 100%;
+    min-height: rem(300);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .contactInfoBox {
+      text-align: center;
+      img {
+        width: rem(70);
+      }
+      .contactInfoLogoText {
+        font: {
+          size: rem(19);
+          weight: 500;
+        }
+        color: $light;
+      }
+      address {
+        white-space: nowrap;
+        font: {
+          size: rem(14);
+          weight: 400;
+        }
+        color: $gray;
+        margin: rem(3);
+      }
+      a {
+        font: {
+          size: rem(14);
+          weight: 400;
+        }
+        color: $gray;
+        text-decoration: none;
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+  .contactForm {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("/public/darkfade-contact-bg.jpg");
+    background-position: center;
+    background-size: cover;
+    form {
+      width: rem(300);
+      max-width: 90%;
+      label {
+        display: block;
+        color: $light;
+        margin-bottom: rem(2);
+        text-shadow: 0 0 rem(3) $dark;
+        font: {
+          size: rem(20);
+          weight: 400;
+        }
+      }
+      input,
+      textarea {
+        display: block;
+        width: 100%;
+        padding: rem(16) rem(10);
+        background-color: #000000a8;
+        color: $gray;
+        border: none;
+        margin-bottom: rem(5);
+        border-bottom: rem(2) solid transparent;
+        &:focus {
+          border-bottom: rem(2) solid $light;
+          outline: none;
+        }
+      }
+      button {
+        margin-top: rem(10);
+        padding: rem(16) rem(24);
+        color: $light;
+        background-color: $dark2;
+        border: none;
+        cursor: pointer;
+        font: {
+          size: rem(18);
+          weight: 500;
+        }
+        &:hover {
+          background-color: $dark;
+        }
+      }
+    }
+  }
+  @media (max-width: $md) {
+    padding-top: rem(60);
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    .contactForm {
+      padding-top: rem(30);
+      padding-bottom: rem(30);
+    }
+  }
+}

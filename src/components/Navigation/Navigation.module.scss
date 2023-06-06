@@ -1,0 +1,183 @@
+@import "../../scss/variables";
+
+.nav_top {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 rem(30);
+  background-color: $dark;
+  height: rem(60);
+  box-shadow: 0 0 rem(2) $dark2;
+  border-bottom-left-radius: rem(2);
+  border-bottom-right-radius: rem(2);
+  display: none;
+  z-index: 1000;
+  @media (max-width: $lg) {
+    display: flex;
+  }
+  img {
+    width: rem(100);
+  }
+  button {
+    width: rem(50);
+    height: rem(40);
+    border-radius: rem(10);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: rem(18);
+    border: none;
+    color: $light;
+    background-color: #2e2d2d75;
+  }
+}
+.navlist_bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  z-index: 1009;
+  background-color: #000000e3;
+  display: none;
+}
+#navlist {
+  display: none;
+}
+.nav_start {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  img {
+    width: rem(170);
+  }
+}
+.nav_middle {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  &_pages {
+    list-style-type: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    li {
+      // margin: rem(2);
+      position: relative;
+      // letter-spacing: rem(1.1);
+      text-shadow: 0 0 rem(2) $dark2;
+      font: {
+        size: rem(16);
+        weight: 500;
+      }
+      a {
+        margin-inline: auto;
+        color: $light;
+        text-decoration: none;
+        padding: rem(2) rem(5);
+        display: block;
+        margin-bottom: rem(2);
+        width: max-content;
+        position: relative;
+        .nav_link_bg {
+          border-radius: rem(4);
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 0;
+          height: 100%;
+          background-color: $gray-trans;
+          transition: width 0.3s ease-in-out;
+          z-index: 1010;
+        }
+        &:hover {
+          .nav_link_bg {
+            width: 100%;
+            height: 100%;
+          }
+        }
+        .nav_link_text {
+          z-index: 1011;
+        }
+      }
+
+      &.language {
+        ul {
+          list-style-type: none;
+          position: absolute;
+          top: 100%;
+          left: 50%;
+          transform: translateX(-50%);
+          display: none;
+          li {
+            text-align: center;
+            cursor: pointer;
+            margin: rem(5);
+          }
+        }
+        &:hover {
+          ul {
+            display: block;
+          }
+        }
+      }
+    }
+  }
+}
+.nav_end {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  .socialMedia {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style-type: none;
+    li {
+      width: rem(30);
+      height: rem(30);
+      margin: rem(5);
+      overflow: hidden;
+      a {
+        position: relative;
+        color: $light;
+        width: 100%;
+        height: 100%;
+        display: block;
+        font-size: rem(20);
+        .socialMedia_icons1 {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          transition: top 0.3s ease-in-out;
+        }
+        .socialMedia_icons2 {
+          position: absolute;
+          top: -50%;
+          left: 50%;
+          color: $gray-trans;
+          transform: translate(-50%, -50%);
+          transition: top 0.3s ease-in-out;
+        }
+        &:hover {
+          .socialMedia_icons1 {
+            top: -50%;
+          }
+          .socialMedia_icons2 {
+            top: 50%;
+          }
+        }
+      }
+    }
+  }
+}

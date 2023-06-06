@@ -1,8 +1,14 @@
 {
   "title": "title in francer",
   "home": "Accueil",
-  "about": "À propos",
-  "appointment":"Rondez-vous",
+  "about": "À Propos",
+  "appointment":"Rendez-Vous",
   "contact": "Contact",
-  "language": "Langue"
+  "language": "La Langue",
+  "get_offre_btn": "Prendre Rendez-Vous Avec Saïd",
+  "slider_title": "Notre identité",
+  "name": "Nom",
+  "email": "E-mail",
+  "message": "Message",
+  "send": "ENVOYER"
 }

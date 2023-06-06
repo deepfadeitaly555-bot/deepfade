@@ -1,0 +1,4 @@
+@function rem($rem) {
+  $newRem: calc($rem / 16) + rem;
+  @return $newRem;
+}
