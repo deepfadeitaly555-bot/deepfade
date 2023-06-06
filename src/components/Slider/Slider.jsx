@@ -36,7 +36,6 @@ const Slider = () => {
   }
   useEffect(()=>  {
     fetchImages()
-    console.log(window.innerWidth)
   },[])
   return (
     <div className={styles.slider} id="slider">

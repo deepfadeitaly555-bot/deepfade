@@ -1,0 +1,56 @@
+@import '../../scss/variables';
+
+.successMsg {
+  width: rem(600);
+  min-height: rem(160);
+  max-width: 80%;
+  background-color: $light;
+  border-radius: rem(10);
+  z-index: 1110;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  button {
+    position: absolute;
+    top: rem(10);
+    right: rem(10);
+    color: $light;
+    background-color: #000000e8;
+    width: rem(30);
+    height: rem(30);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 50%;
+    box-shadow: 0 0 rem(3) $dark;
+    cursor: pointer;
+    font: {
+      size: rem(16);
+    }
+  }
+  p {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 90%;
+    max-height: 90%;
+    text-align: center;
+    font: {
+      size: rem(15);
+      weight: 500;
+    }
+  }
+}
+
+.msgBg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  z-index: 1100;
+  background-color: #000000e8;
+}

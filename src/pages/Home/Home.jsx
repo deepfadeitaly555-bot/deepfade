@@ -1,11 +1,31 @@
-import React from "react";
+import React, { useEffect } from "react";
 import styles from "./Home.module.scss";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import Slider from "../../components/Slider/Slider";
+import { motion, useAnimation } from "framer-motion";
+import { useInView } from "react-intersection-observer";
+const textVariants = {
+  startIn: {
+    scale: 0,
+  },
+  endIn: {
+    scale: 1,
+    transition: {
+      duration: 1,
+    },
+  },
+};
 
 const Home = () => {
-  const { t, i18n } = useTranslation();
+  const [t, i18n] = useTranslation();
+  const controls = useAnimation();
+  const [ref, inView] = useInView();
+  useEffect(() => {
+    if (inView) {
+      controls.start("endIn");
+    }
+  }, [controls, inView]);
   return (
     <div className={styles.home}>
       <header className={styles.header}>
@@ -17,7 +37,13 @@ const Home = () => {
         </a>
       </header>
       <section className={styles.getOffre} id="getOffre">
-        <div className={styles.getOffreBox}>
+        <motion.div
+          ref={ref}
+          animate={controls}
+          initial="startIn"
+          variants={textVariants}
+          className={styles.getOffreBox}
+        >
           <img
             src="/darkfade1.png"
             className={styles.getOffreLogo}
@@ -28,8 +54,10 @@ const Home = () => {
             44 Rue Carnot, 02400 Château-Thierry
           </address>
           <div className={styles.getOffrePhone}>+212 6 30 03 45 45</div>
-          <Link to='/appointment' className={styles.getOffreBtn}>{t("get_offre_btn")}</Link>
-        </div>
+          <Link to="/appointment" className={styles.getOffreBtn}>
+            {t("get_offre_btn")}
+          </Link>
+        </motion.div>
       </section>
       <Slider />
     </div>

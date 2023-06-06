@@ -10,5 +10,6 @@
   "name": "Name",
   "email": "Email",
   "message": "Message",
-  "send": "SEND"
+  "send": "SEND",
+  "thank_you_msg": "Thank you for reaching out to us! We have received your message and our team will be in touch with you shortly. We appreciate your interest in DarkFade and look forward to providing you with exceptional service."
 }

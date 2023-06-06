@@ -83,7 +83,9 @@
       color: $gray;
       display: block;
       margin: rem(5);
-      white-space: none;
+      white-space: nowrap;
+      height: max-content;
+      overflow: hidden;
       font: {
         size: rem(16);
         weight: 400;
@@ -92,6 +94,8 @@
     .getOffrePhone {
       color: $gray;
       white-space: none;
+      height: max-content;
+      overflow: hidden;
       font: {
         size: rem(16);
         weight: 500;
@@ -109,7 +113,7 @@
       background-color: $light;
       color: $dark;
       border-radius: rem(4);
-      border: rem(2) solid #eeecec;
+      border: none;
       cursor: pointer;
       text-decoration: none;
       display: block;

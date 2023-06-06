@@ -10,5 +10,6 @@
   "name": "Nome",
   "email": "E-mail",
   "message": "Messaggio",
-  "send": "INVIA"
+  "send": "INVIA",
+  "thank_you_msg": "Grazie per averci contattato! Abbiamo ricevuto il tuo messaggio e il nostro team ti contatterà a breve. Apprezziamo il tuo interesse per DarkFade e non vediamo l'ora di fornirti un servizio eccezionale."
 }
