@@ -11,5 +11,14 @@
   "email": "Email",
   "message": "Message",
   "send": "SEND",
-  "thank_you_msg": "Thank you for reaching out to us! We have received your message and our team will be in touch with you shortly. We appreciate your interest in DarkFade and look forward to providing you with exceptional service."
+  "thank_you_msg": "Thank you for reaching out to us! We have received your message and our team will be in touch with you shortly. We appreciate your interest in DarkFade and look forward to providing you with exceptional service.",
+  "about_title": "A team of professionals at your service",
+  "about_our_team_title": "Our Team",
+  "about_our_team_desc": "At DarkFade, our team is made up of professionals who are passionate about the art of men's hairstyling. We are dedicated to providing high quality service and creating custom looks that showcase your style and individuality. Each of our members is highly trained and experienced, and we work together to provide you with an exceptional hairstyling experience. We listen to your needs and strive to exceed your expectations with every visit.",
+  "about_our_brand": "DarkFade isn't just a hair salon, it's a unique concept created by Said, our founder and exclusive hairstylist. DarkFade embodies elegance, style and confidence. With meticulous attention to detail and a passion for perfection, Said created DarkFade to provide a space where men can feel comfortable, relax and achieve flawless haircuts. DarkFade is more than just a salon, it's a destination for men looking for a first-class hairdressing experience.",
+  "about_our_values_title": "Our values",
+  "about_our_values_desc": "At DarkFade, we are guided by core values that define our approach to hairstyling and our relationship with our customers:",
+  "about_our_values_excellence": "Excellence: We are committed to providing excellent hairdressing services. We make every effort to master the latest techniques and trends in order to offer you exceptional results.",
+  "about_our_values_personalization": "Personalization: We understand that every man is unique. That's why we strive to create custom looks that showcase your individual style and personality.",
+  "about_our_values_customer": "Customer Service: Your satisfaction is our top priority. We are committed to providing exceptional customer service, ensuring that you feel welcomed, comfortable and cared for with every visit."
 }

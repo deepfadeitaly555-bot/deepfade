@@ -3,7 +3,8 @@ import styles from "./Contact.module.scss";
 import { useTranslation } from "react-i18next";
 import { siteUrl } from "../../App";
 import SuccessMsg from "../../components/SuccessMsg/SuccessMsg";
-import axios from 'axios'
+import axios from "axios";
+import { motion } from "framer-motion";
 
 const Contact = () => {
   const [t, i18n] = useTranslation();
@@ -11,19 +12,27 @@ const Contact = () => {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
-  const [showMsg,setShowMsg] = useState(false)
+  const [showMsg, setShowMsg] = useState(false);
   const addMessage = async (e) => {
     e.preventDefault();
-    await axios.post(`${siteUrl}/rondez-vous/contact`, {
-      name,email,message
-    })
-      .then(res => setShowMsg(true))
-      .catch(err => console.log('Somtiong Is Wrong!'))
+    await axios
+      .post(`${siteUrl}/rondez-vous/contact`, {
+        name,
+        email,
+        message,
+      })
+      .then((res) => setShowMsg(true))
+      .catch((err) => console.log("Somtiong Is Wrong!"));
   };
   return (
     <div className={styles.contact}>
       <div className={styles.contactInfo}>
-        <div className={styles.contactInfoBox}>
+        <motion.div
+          className={styles.contactInfoBox}
+          initial={{ scale: 0 }}
+          animate={{ scale: 1 }}
+          transition={{ duration: 1 }}
+        >
           <img
             src="/darkfade1.png"
             className={styles.contactInfoImage}
@@ -37,7 +46,7 @@ const Contact = () => {
           <a href="tel:+212630034545" className={styles.contactInfoPhone}>
             +212 6 30 03 45 45
           </a>
-        </div>
+        </motion.div>
       </div>
       <div className={styles.contactForm}>
         <form onSubmit={addMessage} method="post">

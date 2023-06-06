@@ -79,6 +79,7 @@
         border: none;
         margin-bottom: rem(5);
         border-bottom: rem(2) solid transparent;
+        resize: none;
         &:focus {
           border-bottom: rem(2) solid $light;
           outline: none;

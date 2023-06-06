@@ -1,0 +1,154 @@
+@import "../../scss/variables";
+
+@mixin paragraph() {
+  letter-spacing: rem(1.1);
+  line-height: rem(16.5);
+  text-align: justify;
+  font: {
+    size: rem(14);
+    weight: 400;
+  }
+}
+@mixin title() {
+  color: $gray-trans;
+  text-shadow: 0 0 rem(2) $dark;
+  margin-bottom: rem(20);
+  white-space: nowrap;
+  font: {
+    size: rem(30);
+    weight: 300;
+  }
+}
+
+.about {
+  background-color: $dark2;
+  color: $gray;
+  overflow: hidden;
+  &Header {
+    padding: rem(150) rem(0);
+    text-align: center;
+    .brand {
+      font: {
+        size: rem(13);
+        weight: 400;
+      }
+      text-shadow: 0 0 rem(3) $dark, 0 0 rem(3) $dark;
+      letter-spacing: rem(1.5);
+      color: $gray-trans;
+    }
+    .aboutTitle {
+      width: rem(400);
+      max-width: 90%;
+      margin-inline: auto;
+      text-shadow: 0 0 rem(2) $dark;
+      font: {
+        size: rem(50);
+      }
+      color: $gray-trans;
+      .title_char {
+        width: max-content;
+        height: max-content;
+        overflow: hidden;
+      }
+      @media (max-width: $sm) {
+        font-size: rem(30);
+      }
+    }
+    @media (max-width: $sm) {
+      margin-top: rem(50);
+      padding: rem(100) 0;
+    }
+  }
+  .ourTeam {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    .ourTeamInfo {
+      padding: 0 rem(20);
+      overflow: hidden;
+      .ourTeamTitle {
+        @include title();
+      }
+      .ourTeamDesc {
+        @include paragraph();
+        @media(min-width: $lg) {
+          text-align: left;
+        }
+      }
+    }
+    @media (max-width: $md) {
+      grid-template-columns: 1fr;
+    }
+    .team {
+      display: flex;
+      align-items: center;
+      justify-content: left;
+      padding-inline: rem(20);
+      img {
+        width: rem(90);
+      }
+      p {
+        margin-top: rem(10);
+        font: {
+          size: rem(20);
+          weight: 500;
+        }
+      }
+      @media (max-width: $md) {
+        margin-top: rem(30);
+      }
+    }
+  }
+}
+.our_brand {
+  padding: rem(100) rem(20);
+  article {
+    @include paragraph();
+    width: rem(600);
+    max-width: 100%;
+    margin-inline: auto;
+    @media(min-width: $lg) {
+      text-align: center;
+    }
+  }
+  @media (max-width: $md) {
+    padding: rem(60) rem(20);
+  }
+}
+.ourValues {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding-bottom: rem(20);
+  .ourValuesStart {
+    padding-inline: rem(20);
+    width: 100%;
+    text-align: center;
+    img {
+      width: rem(400);
+      max-width: 100%;
+      border-radius: rem(20);
+    }
+  }
+  .ourValuesEnd {
+    padding-inline: rem(20);
+    width: 100%;
+    h3 {
+      @include title();
+    }
+    p {
+      @include paragraph();
+      @media(min-width: $lg) {
+        text-align: left;
+      }
+    }
+  }
+  @media(max-width: $md) {
+    grid-template-columns: 1fr;
+    .ourValuesStart {
+      img {
+        width: 100%;
+        max-width: 100%;
+      }
+      margin-bottom: rem(20);
+    }
+  }
+}

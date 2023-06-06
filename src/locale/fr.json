@@ -11,5 +11,14 @@
   "email": "E-mail",
   "message": "Message",
   "send": "ENVOYER",
-  "thank_you_msg": "Merci de nous avoir contactés ! Nous avons bien reçu votre message et notre équipe vous contactera sous peu. Nous apprécions votre intérêt pour DarkFade et sommes impatients de vous fournir un service exceptionnel."
+  "thank_you_msg": "Merci de nous avoir contactés ! Nous avons bien reçu votre message et notre équipe vous contactera sous peu. Nous apprécions votre intérêt pour DarkFade et sommes impatients de vous fournir un service exceptionnel.",
+  "about_title": "Une équipe de professionnels à votre service",
+  "about_our_team_title": "Notre équipe",
+  "about_our_team_desc": "Chez DarkFade, notre équipe est composée de professionnels passionnés par l'art de la coiffure masculine. Nous nous engageons à fournir un service de haute qualité et à créer des looks personnalisés qui mettent en valeur votre style et votre individualité. Chacun de nos membres est hautement qualifié et expérimenté, et nous travaillons ensemble pour vous offrir une expérience de coiffure exceptionnelle. Nous écoutons vos besoins et nous nous efforçons de dépasser vos attentes à chaque visite.",
+  "about_our_brand": "DarkFade n'est pas qu'un salon de coiffure, c'est un concept unique créé par Said, notre fondateur et coiffeur exclusif. DarkFade incarne l'élégance, le style et la confiance. Avec une attention méticuleuse aux détails et une passion pour la perfection, Said a créé DarkFade pour fournir un espace où les hommes peuvent se sentir à l'aise, se détendre et obtenir des coupes de cheveux impeccables. DarkFade est plus qu'un simple salon, c'est une destination pour les hommes à la recherche d'une expérience de coiffure de première classe.",
+  "about_our_values_title": "Nos valeurs",
+  "about_our_values_desc": "Chez DarkFade, nous sommes guidés par des valeurs fondamentales qui définissent notre approche de la coiffure et notre relation avec nos clients:",
+  "about_our_values_excellence": "Excellence: Nous nous engageons à fournir d'excellents services de coiffure. Nous mettons tout en œuvre pour maîtriser les dernières techniques et tendances afin de vous offrir des résultats exceptionnels.",
+  "about_our_values_personalization": "Personnalisation: Nous comprenons que chaque homme est unique. C'est pourquoi nous nous efforçons de créer des looks personnalisés qui mettent en valeur votre style et votre personnalité.",
+  "about_our_values_customer": "Service client: votre satisfaction est notre priorité absolue. Nous nous engageons à fournir un service client exceptionnel, en veillant à ce que vous vous sentiez bien accueilli, à l'aise et pris en charge à chaque visite."
 }
