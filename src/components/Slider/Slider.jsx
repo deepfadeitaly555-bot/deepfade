@@ -28,9 +28,9 @@ const Slider = () => {
     // grid >> 540px	720px	960px	1140px	1320px
     if (window.innerWidth < 540) {
       return 1
-    } else if (window.innerWidth > 540 && window.innerWidth < 720) {
+    } else if (window.innerWidth > 540 && window.innerWidth < 960) {
       return 2
-    } else if (window.innerWidth > 720) {
+    } else  {
       return 3
     }
   }
@@ -48,6 +48,7 @@ const Slider = () => {
         navigation
         pagination={{ clickable: true }}
         scrollbar={{ draggable: true }}
+        loop
       >
         {images.map(el=> {
           return <SwiperSlide key={el.id}>

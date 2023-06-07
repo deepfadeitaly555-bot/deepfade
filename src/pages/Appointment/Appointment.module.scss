@@ -1,0 +1,45 @@
+@import '../../scss/variables';
+
+
+
+.header {
+  width: 100%;
+  height: rem(250);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  img {
+    width: rem(300);
+    max-width: 90%;
+  }
+  @media(max-width: $lg) {
+    margin-top: rem(60);
+    height: rem(170);
+  }
+  @media(max-width: $sm) {
+    height: rem(150);
+    img{
+      width: rem(220);
+    }
+  }
+}
+.category {
+  width: rem(800);
+  max-width: 90%;
+  margin-inline: auto;
+  margin-bottom: rem(30);
+  h2 {
+    font: {
+      size: rem(28);
+      weight: 500;
+    }
+    color: $gray;
+    margin-bottom: rem(10);
+    @media(max-width: $sm) {
+      font-size: rem(22);
+    }
+  }
+}
+.coupecard {
+  box-shadow: 0 0 rem(3) #e9e9e9a4, 0 0 rem(3) #e9e9e9a4;
+}

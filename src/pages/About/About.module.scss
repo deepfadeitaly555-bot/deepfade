@@ -8,6 +8,9 @@
     size: rem(14);
     weight: 400;
   }
+  @media(min-width: $md) {
+    max-width: rem(400);
+  }
 }
 @mixin title() {
   color: $gray-trans;
@@ -15,8 +18,8 @@
   margin-bottom: rem(20);
   white-space: nowrap;
   font: {
-    size: rem(30);
-    weight: 300;
+    size: rem(40);
+    weight: 200;
   }
 }
 
@@ -70,7 +73,7 @@
       }
       .ourTeamDesc {
         @include paragraph();
-        @media(min-width: $lg) {
+        @media (min-width: $lg) {
           text-align: left;
         }
       }
@@ -106,8 +109,9 @@
     width: rem(600);
     max-width: 100%;
     margin-inline: auto;
-    @media(min-width: $lg) {
+    @media (min-width: $md) {
       text-align: center;
+      max-width: rem(600)
     }
   }
   @media (max-width: $md) {
@@ -136,12 +140,12 @@
     }
     p {
       @include paragraph();
-      @media(min-width: $lg) {
+      @media (min-width: $lg) {
         text-align: left;
       }
     }
   }
-  @media(max-width: $md) {
+  @media (max-width: $md) {
     grid-template-columns: 1fr;
     .ourValuesStart {
       img {
