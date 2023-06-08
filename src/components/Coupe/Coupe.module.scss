@@ -68,23 +68,8 @@
       display: flex;
       align-items: center;
       justify-content: end;
-      .button {
-        background-color: $light;
-        border: rem(1) solid $dark;
-        color: $dark;
-        padding: rem(4) rem(8);
-        border-radius: rem(4);
-        cursor: pointer;
+      a {
         text-decoration: none;
-        font: {
-          size: rem(12);
-          weight: 600;
-        }
-        transition: color .2s ease-in-out, border-color .2s ease-in-out;
-        &:hover {
-          color: $gray;
-          border-color: $gray;
-        }
       }
     }
   }

@@ -5,6 +5,7 @@ import { useSelector, useDispatch } from "react-redux";
 import { fetchCoupe } from "../../store/slices/coupeSlice";
 import { useTranslation } from "react-i18next";
 import Coupe from "../../components/Coupe/Coupe";
+import Header from "../../components/Header/Header";
 
 const Appointment = () => {
   const [t, i18n] = useTranslation();
@@ -26,9 +27,7 @@ const Appointment = () => {
   };
   return (
     <div className={styles.appointment}>
-      <header className={styles.header}>
-        <img src="/darkfade-dark.png" alt="darkfade logo" />
-      </header>
+      <Header />
       <main>
         {category.isloading ? (
           <></>

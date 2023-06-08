@@ -4,6 +4,7 @@ import styles from "./Coupe.module.scss";
 import { Link } from "react-router-dom";
 import { useSelector, useDispatch } from "react-redux";
 import { addToCart } from "../../store/slices/cartSlice";
+import Button from "../Button/Button";
 
 const Coupe = (props) => {
   const [t, i18n] = useTranslation();
@@ -64,6 +65,7 @@ const Coupe = (props) => {
             onClick={() =>
               dispatch(
                 addToCart({
+                  id: data.id,
                   name_en: data.name_en,
                   name_fr: data.name_fr,
                   name_it: data.name_it,
@@ -72,9 +74,8 @@ const Coupe = (props) => {
                 })
               )
             }
-            className={styles.button}
           >
-            {t("choose")}
+          <Button name={t("choose")}/>
           </Link>
         </div>
       </div>

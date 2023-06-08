@@ -9,6 +9,7 @@
   "slider_title": "Notre identité",
   "name": "Nom",
   "email": "E-mail",
+  "phone": "Téléphone",
   "message": "Message",
   "send": "ENVOYER",
   "thank_you_msg": "Merci de nous avoir contactés ! Nous avons bien reçu votre message et notre équipe vous contactera sous peu. Nous apprécions votre intérêt pour DarkFade et sommes impatients de vous fournir un service exceptionnel.",
@@ -23,5 +24,10 @@
   "about_our_values_customer": "Service client: votre satisfaction est notre priorité absolue. Nous nous engageons à fournir un service client exceptionnel, en veillant à ce que vous vous sentiez bien accueilli, à l'aise et pris en charge à chaque visite.",
   "choose": "Choisir",
   "more_details": "Plus de détails",
-  "fewer_details": "Moins de détails"
+  "fewer_details": "Moins de détails",
+  "delete": "Supprimer",
+  "add_new_service": "Ajouter une prestation à la suite",
+  "select_date_time": "Choix de la date & heure",
+  "date_time_selected": "Date et heure sélectionnées",
+  "modifier": "Modifier"
 }

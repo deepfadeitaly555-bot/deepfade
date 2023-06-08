@@ -1,0 +1,190 @@
+@import "../../scss/variables";
+
+@mixin box-position() {
+  width: rem(800);
+  max-width: 90%;
+  margin-inline: auto;
+}
+@mixin title() {
+  color: $dark;
+  font: {
+    size: rem(25);
+    weight: 700;
+  }
+  @media (max-width: $sm) {
+    font-size: rem(20);
+  }
+}
+.cartEl {
+  @include box-position();
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: rem(10);
+  box-shadow: 0 0 rem(3);
+  box-shadow: 0 0 rem(3) #e9e9e9a4, 0 0 rem(3) #e9e9e9a4;
+  padding: rem(20) rem(30);
+  @media (max-width: $sm) {
+    padding: rem(10) rem(14);
+  }
+  p {
+    color: $gray;
+    font: {
+      size: rem(14);
+      weight: 500;
+    }
+    @media (max-width: $sm) {
+      font-size: rem(12);
+    }
+  }
+}
+.btnBox {
+  @include box-position();
+  margin-bottom: rem(10);
+  .newServiceBtn {
+    color: $light;
+    background-color: $dark;
+    width: max-content;
+    height: max-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: rem(16) rem(25);
+    text-decoration: none;
+    border-radius: rem(4);
+    font: {
+      size: rem(14);
+      weight: 500;
+    }
+    svg {
+      margin-right: rem(3);
+      color: $light;
+    }
+    :hover {
+      background-color: $dark2;
+    }
+  }
+}
+.dateTimeTitle {
+  @include box-position();
+  @include title();
+  margin-bottom: rem(10);
+}
+.dateTime {
+  @include box-position();
+  overflow-x: scroll;
+  box-shadow: $shadow;
+  @include scrollbar-style();
+  margin-bottom: rem(10);
+  .dateTimeBox {
+    display: flex;
+    width: max-content;
+    .dayBox {
+      width: rem(130);
+      text-align: center;
+      @media (max-width: $sm) {
+        width: rem(80);
+      }
+      h6 {
+        font: {
+          size: rem(14);
+          weight: 500;
+        }
+        color: $gray;
+        padding: rem(10);
+        border-bottom: rem(1) solid $gray-trans;
+      }
+      p {
+        font: {
+          size: rem(14);
+          weight: 400;
+        }
+        color: $gray;
+        margin: rem(7);
+        cursor: pointer;
+        &:hover {
+          font-weight: 600;
+        }
+      }
+    }
+  }
+}
+.selectedTimeBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100% !important;
+  padding: rem(0) rem(30);
+  padding-top: rem(20);
+  @media (max-width: $sm) {
+    padding-inline: rem(14);
+  }
+  .selectedTime {
+    color: $gray;
+    font: {
+      size: rem(14);
+      weight: 500;
+    }
+    @media (max-width: $sm) {
+      font-size: rem(12);
+    }
+  }
+  .modifierButton {
+    @include button-style();
+  }
+}
+.identificationTitle {
+  @include box-position();
+  @include title();
+  margin-bottom: rem(10);
+}
+.formBox {
+  @include box-position();
+  box-shadow: $shadow;
+  margin-bottom: rem(20);
+  padding: rem(20) rem(30);
+  @media (max-width: $sm) {
+    padding: rem(10) rem(14);
+  }
+  border-radius: rem(2);
+  label {
+    display: block;
+    color: $dark;
+    margin-bottom: rem(5);
+    // text-shadow: 0 0 rem(3) $gray;
+    font: {
+      size: rem(20);
+      weight: 500;
+    }
+  }
+  input {
+    display: block;
+    width: 100%;
+    padding: rem(16) rem(10);
+    background-color: #3b3b3b23;
+    color: $dark;
+    border: none;
+    margin-bottom: rem(15);
+    border-bottom: rem(2) solid transparent;
+    resize: none;
+    &:focus {
+      border-bottom: rem(2) solid $dark;
+      outline: none;
+    }
+  }
+  button {
+    margin-top: rem(10);
+    padding: rem(16) rem(24);
+    color: $light;
+    background-color: $dark2;
+    border: none;
+    cursor: pointer;
+    font: {
+      size: rem(18);
+      weight: 500;
+    }
+    &:hover {
+      background-color: $dark;
+    }
+  }
+}
