@@ -5,10 +5,20 @@ import { useTranslation } from "react-i18next";
 import { AiOutlineMenu, AiFillInstagram, AiOutlineClose } from "react-icons/ai";
 import { FaTwitter, FaFacebookF, FaYoutube } from "react-icons/fa";
 import { FiTwitter, FiFacebook, FiYoutube, FiInstagram } from "react-icons/fi";
+import axios from 'axios'
+import {siteUrl} from '../../App'
 
 const Navigation = () => {
   const [t, i18n] = useTranslation();
-
+  const [accounts,setAccounts] = useState({twitter:'',facebook:'',youtube:'',instagram:''})
+  const fetchAccounts = async () => {
+    const res = await axios.get(`${siteUrl}/darkfade/social-media`)
+    const data = await res.data
+    setAccounts(data)
+  }
+  useEffect(()=> {
+    fetchAccounts()
+  },[])
   const language_change = () => {
     const language_list = document.querySelector("#language_list");
     language_list.style.display === "block"
@@ -119,22 +129,22 @@ const Navigation = () => {
         <div className={styles.navlist_end}>
           <ul>
             <li>
-              <a href="">
+              <a href={accounts.twitter}>
                 <FaTwitter />
               </a>
             </li>
             <li>
-              <a href="">
+              <a href={accounts.facebook}>
                 <FaFacebookF />
               </a>
             </li>
             <li>
-              <a href="">
+              <a href={accounts.youtube}>
                 <FaYoutube />
               </a>
             </li>
             <li>
-              <a href="">
+              <a href={accounts.instagram}>
                 <AiFillInstagram />
               </a>
             </li>
@@ -218,7 +228,7 @@ const Navigation = () => {
         <div className={styles.nav_end}>
           <ul className={styles.socialMedia}>
             <li>
-              <a href="">
+              <a href={accounts.twitter}>
                 <span className={styles.socialMedia_icons1}>
                   <FaTwitter />
                 </span>
@@ -228,7 +238,7 @@ const Navigation = () => {
               </a>
             </li>
             <li>
-              <a href="">
+              <a href={accounts.facebook}>
                 <span className={styles.socialMedia_icons1}>
                   <FaFacebookF />
                 </span>
@@ -238,7 +248,7 @@ const Navigation = () => {
               </a>
             </li>
             <li>
-              <a href="">
+              <a href={accounts.youtube}>
                 <span className={styles.socialMedia_icons1}>
                   <FaYoutube />
                 </span>
@@ -248,7 +258,7 @@ const Navigation = () => {
               </a>
             </li>
             <li>
-              <a href="">
+              <a href={accounts.instagram}>
                 <span className={styles.socialMedia_icons1}>
                   <AiFillInstagram />
                 </span>

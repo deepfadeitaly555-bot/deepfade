@@ -6,12 +6,19 @@ import { fetchCoupe } from "../../store/slices/coupeSlice";
 import { useTranslation } from "react-i18next";
 import Coupe from "../../components/Coupe/Coupe";
 import Header from "../../components/Header/Header";
+import { animateScroll } from "react-scroll";
+import Footer from "../../components/Footer/Footer";
 
 const Appointment = () => {
   const [t, i18n] = useTranslation();
   const dispatch = useDispatch();
   const category = useSelector((state) => state.category);
   const coupe = useSelector((state) => state.coupe);
+  useEffect(() => {
+    animateScroll.scrollToTop({
+      duration: 0,
+    });
+  }, [location.pathname]);
   useEffect(() => {
     dispatch(fetchCategory());
     dispatch(fetchCoupe());
@@ -30,9 +37,13 @@ const Appointment = () => {
       <Header />
       <main>
         {category.isloading ? (
-          <></>
+          <div className={styles.isLoading}>
+            <img src="/darkfade1.png" alt="" />
+          </div>
         ) : category.hasError ? (
-          <></>
+          <div className={styles.hasError}>
+            <img src="/404.jpg" alt="page not found 404 page" />
+          </div>
         ) : category.data.length > 0 ? (
           category.data.map((c) => {
             return (
@@ -58,6 +69,7 @@ const Appointment = () => {
           ""
         )}
       </main>
+      <Footer />
     </div>
   );
 };

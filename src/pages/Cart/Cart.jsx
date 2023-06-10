@@ -10,6 +10,8 @@ import { Link } from "react-router-dom";
 import axios from "axios";
 import { siteUrl } from "../../App";
 import SuccessMsg from "../../components/SuccessMsg/SuccessMsg";
+import { animateScroll } from "react-scroll";
+import Footer from "../../components/Footer/Footer";
 
 const Cart = () => {
   const [t, i18n] = useTranslation();
@@ -81,6 +83,11 @@ const Cart = () => {
     setDateTime(time);
     modifierButton.onclick = () => dateTimeLoop();
   };
+  useEffect(() => {
+    animateScroll.scrollToTop({
+      duration: 0
+    });
+  }, [location.pathname]);
   useEffect(() => {
     dateTimeLoop();
   }, []);
@@ -165,6 +172,7 @@ const Cart = () => {
         </form>
       </div>
       <SuccessMsg showMsg={showMsg} editMsg={setShowMsg} />
+      <Footer />
     </div>
   );
 };

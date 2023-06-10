@@ -1,10 +1,11 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import styles from "./Contact.module.scss";
 import { useTranslation } from "react-i18next";
 import { siteUrl } from "../../App";
 import SuccessMsg from "../../components/SuccessMsg/SuccessMsg";
 import axios from "axios";
 import { motion } from "framer-motion";
+import { animateScroll } from "react-scroll";
 
 const Contact = () => {
   const [t, i18n] = useTranslation();
@@ -13,17 +14,36 @@ const Contact = () => {
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
   const [showMsg, setShowMsg] = useState(false);
-  const addMessage = async (e) => {
+  const [data, setData] = useState({address: '',phone:''});
+  const addMessage = async () => {
     e.preventDefault();
     await axios
       .post(`${siteUrl}/rondez-vous/contact`, {
         name,
         email,
         message,
-      })
+      },{
+        timeout: 1000,
+        headers: {'Content-Type': 'application/json'}
+        })
       .then((res) => setShowMsg(true))
       .catch((err) => console.log("Somtiong Is Wrong!"));
   };
+  const fetchData = async () => {
+    const res = await axios.get(`${siteUrl}/darkfade/my-data`);
+    const resData = await res.data;
+    setData(resData);
+  };
+  useEffect(() => {
+    fetchData();
+    console.log(data.address);
+  }, []);
+  useEffect(() => {
+    animateScroll.scrollToTop({
+      duration: 0,
+    });
+  }, [location.pathname]);
+
   return (
     <div className={styles.contact}>
       <div className={styles.contactInfo}>
@@ -41,10 +61,10 @@ const Contact = () => {
           />
           <div className={styles.contactInfoLogoText}>DARK FADE</div>
           <address className={styles.contactInfoAddress}>
-            52 Rue de la Croix Nivert, 75015 Paris
+            {data.address}
           </address>
           <a href="tel:+212630034545" className={styles.contactInfoPhone}>
-            +212 6 30 03 45 45
+            +{data.phone}
           </a>
         </motion.div>
       </div>

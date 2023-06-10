@@ -9,7 +9,7 @@ import Cart from "./pages/Cart/Cart";
 import NoPage from "./pages/NoPage/NoPage";
 import Navigation from "./components/Navigation/Navigation";
 
-export const siteUrl = `http://localhost:8000`;
+export const siteUrl = `https://saidtaibi.pythonanywhere.com`;
 
 function App() {
   return (
@@ -22,6 +22,7 @@ function App() {
             <Route path="/about" element={<About />} />
             <Route path="/Contact" element={<Contact />} />
             <Route path="/Cart" element={<Cart />} />
+            <Route path="*" element={<NoPage />} />
           </Route>
         </Routes>
       </BrowserRouter>

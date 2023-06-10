@@ -3,6 +3,9 @@ import styles from "./About.module.scss";
 import { useTranslation } from "react-i18next";
 import { motion, useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
+import { animateScroll } from "react-scroll";
+import Footer from '../../components/Footer/Footer'
+
 const outTeamVariant = {
   endIn: { y: 0, transition: { duration: 1 } },
   startIn: { y: "100%" },
@@ -24,6 +27,11 @@ const About = () => {
   const controlsValues = useAnimation();
   const [refValues, inViewValues] = useInView();
   const title = t("about_title");
+  useEffect(() => {
+    animateScroll.scrollToTop({
+      duration: 0,
+    });
+  }, [location.pathname]);
   useEffect(() => {
     inView ? controls.start("endIn") : "";
   }, [inView, controls]);
@@ -97,6 +105,7 @@ const About = () => {
           <p>{t("about_our_values_customer")}</p>
         </motion.div>
       </section>
+      <Footer />
     </div>
   );
 };

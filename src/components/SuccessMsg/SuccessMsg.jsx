@@ -18,7 +18,7 @@ const SuccessMsg = (props) => {
             </button>
             <p className={styles.message}>{t('thank_you_msg')}</p>
           </div>
-          <div className={styles.msgBg} onClick={()=> window.location.href = ''}></div>
+          <div className={styles.msgBg} onClick={()=> window.location.href = '/'}></div>
         </>
       ) : (
         ""

@@ -5,6 +5,9 @@ import { Link } from "react-router-dom";
 import Slider from "../../components/Slider/Slider";
 import { motion, useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
+import { animateScroll } from "react-scroll";
+import Footer from "../../components/Footer/Footer";
+
 const textVariants = {
   startIn: {
     scale: 0,
@@ -21,6 +24,11 @@ const Home = () => {
   const [t, i18n] = useTranslation();
   const controls = useAnimation();
   const [ref, inView] = useInView();
+  useEffect(() => {
+    animateScroll.scrollToTop({
+      duration: 0
+    });
+  }, [location.pathname]);
   useEffect(() => {
     if (inView) {
       controls.start("endIn");
@@ -60,6 +68,7 @@ const Home = () => {
         </motion.div>
       </section>
       <Slider />
+      <Footer />
     </div>
   );
 };

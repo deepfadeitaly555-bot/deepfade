@@ -17,11 +17,13 @@
   &::-webkit-scrollbar-thumb {
     background: $dark; 
     border-radius: rem(2);
+    border: rem(2) solid $gray-trans;
   }
   
   /* Handle on hover */
   &::-webkit-scrollbar-thumb:hover {
     background: $dark2; 
+    border: rem(2) solid $gray-trans;
   }
 }
 
