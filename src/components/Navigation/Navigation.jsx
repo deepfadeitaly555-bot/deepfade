@@ -3,8 +3,10 @@ import styles from "./Navigation.module.scss";
 import { NavLink, Outlet } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { AiOutlineMenu, AiFillInstagram, AiOutlineClose } from "react-icons/ai";
-import { FaTwitter, FaFacebookF, FaYoutube } from "react-icons/fa";
-import { FiTwitter, FiFacebook, FiYoutube, FiInstagram } from "react-icons/fi";
+import { FaWhatsapp, FaFacebookF } from "react-icons/fa";
+import { IoLogoWhatsapp } from "react-icons/io";
+import { FiFacebook, FiInstagram } from "react-icons/fi";
+import { MdEmail, MdOutlineEmail } from "react-icons/md";
 // import axios from 'axios'
 // import {siteUrl} from '../../App'
 
@@ -130,7 +132,7 @@ const Navigation = () => {
           <ul>
             <li>
               <a href={accounts.twitter}>
-                <FaTwitter />
+                <FaWhatsapp />
               </a>
             </li>
             <li>
@@ -140,7 +142,7 @@ const Navigation = () => {
             </li>
             <li>
               <a href={accounts.youtube}>
-                <FaYoutube />
+                <MdEmail />
               </a>
             </li>
             <li>
@@ -230,10 +232,10 @@ const Navigation = () => {
             <li>
               <a href={accounts.twitter}>
                 <span className={styles.socialMedia_icons1}>
-                  <FaTwitter />
+                  <IoLogoWhatsapp />
                 </span>
                 <span className={styles.socialMedia_icons2}>
-                  <FiTwitter />
+                  <FaWhatsapp />
                 </span>
               </a>
             </li>
@@ -250,10 +252,10 @@ const Navigation = () => {
             <li>
               <a href={accounts.youtube}>
                 <span className={styles.socialMedia_icons1}>
-                  <FaYoutube />
+                  <MdEmail />
                 </span>
                 <span className={styles.socialMedia_icons2}>
-                  <FiYoutube />
+                  <MdOutlineEmail />
                 </span>
               </a>
             </li>
