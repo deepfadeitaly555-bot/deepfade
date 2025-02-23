@@ -47,6 +47,10 @@ const Navigation = () => {
   };
   useEffect(() => {
     if (localStorage.getItem("language")) {
+      const langs = ["en", "it"]
+      if (!langs.includes(localStorage.getItem("language"))) {
+        localStorage.setItem("language", "it") 
+      }
       const lang = localStorage.getItem("language")
       i18n.changeLanguage(lang)
     } else {
