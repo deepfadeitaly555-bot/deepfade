@@ -17,6 +17,34 @@
     transform: translate(-50%,-50%);
     height: 100vh;
   }
+  .video_btn_getAppoint {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    // width: rem(300);
+    // height: rem(80);
+    background-color: #ffffff63;
+    color: #ffffff;
+    padding: rem(10) rem(20);
+    // display: flex;
+    // align-items: center;
+    // justify-content: center;
+    border: rem(1) solid $light;
+    text-shadow: 0 0 rem(4) $dark,0 0 rem(2) $dark;
+    border-radius: rem(6);
+    font: 600 rem(16) 'Poppins', sans-serif;
+    white-space: nowrap;
+    text-decoration: none;
+    cursor: pointer;
+    // opacity: 0.6;
+    &:hover {
+      background-color: #ffffffa6;
+    }
+    @media (max-width: $md) {
+      font-size: rem(14);
+    }
+  }
   .video_btn {
     position: absolute;
     left: 50%;

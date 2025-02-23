@@ -40,6 +40,9 @@ const Home = () => {
         <video autoPlay muted loop className={styles.header_video}>
           <source src="/darkfade.mp4" type="video/mp4" />
         </video>
+        <a href="#" className={styles.video_btn_getAppoint}>
+        {t("get_offre_btn")}
+        </a>
         <a href="#getOffre" className={styles.video_btn}>
           <span className={styles.video_btn_2}></span>
         </a>
