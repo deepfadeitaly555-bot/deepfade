@@ -67,6 +67,7 @@
   border-bottom: rem(2) solid $gray;
   .getOffreBox {
     text-align: center;
+    filter: brightness(0.9);
     .getOffreLogo {
       width: rem(100);
     }
