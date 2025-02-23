@@ -1,11 +1,11 @@
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import styles from "./Footer.module.scss";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { FaMapMarkerAlt, FaPhone } from "react-icons/fa";
 import { FiMail } from "react-icons/fi";
-import { siteUrl } from "../../App";
-import axios from "axios";
+// import { siteUrl } from "../../App";
+// import axios from "axios";
 
 const Footer = () => {
   const [t, i18n] = useTranslation();
@@ -18,18 +18,18 @@ const Footer = () => {
     email: "",
     email_link: "",
   });
-  const fetchData = async () => {
-    const res = await axios.get(`${siteUrl}/darkfade/my-data`);
-    const resData = await res.data;
-    setData(resData);
-  };
-  useEffect(() => {
-    fetchData();
-  }, []);
+  // const fetchData = async () => {
+  //   const res = await axios.get(`${siteUrl}/darkfade/my-data`);
+  //   const resData = await res.data;
+  //   setData(resData);
+  // };
+  // useEffect(() => {
+  //   fetchData();
+  // }, []);
   return (
     <footer className={styles.footer}>
       <div className={styles.footerStart}>
-        <img src="/darkfade1.png" alt="darkfade logo footer" />
+        <img src="/deepfade.png" alt="darkfade logo footer" />
         <div className={styles.footerCopyright}>
           Copyright © {time.getFullYear()} DarkFade.
         </div>

@@ -53,11 +53,11 @@ const Home = () => {
           className={styles.getOffreBox}
         >
           <img
-            src="/darkfade1.png"
+            src="/deepfade.png"
             className={styles.getOffreLogo}
             alt="darkfade logo image"
           />
-          <div className={styles.getOffreLogoText}>DARK FADE</div>
+          <div className={styles.getOffreLogoText}>DEEP FADE</div>
           <address className={styles.getOffreAddress}>
             44 Rue Carnot, 02400 Château-Thierry
           </address>

@@ -44,7 +44,7 @@ const About = () => {
   return (
     <div className={styles.about}>
       <header className={styles.aboutHeader}>
-        <div className={styles.brand}>DARKFADE</div>
+        <div className={styles.brand}>DEEPFADE</div>
         <motion.h1
           initial={{ y: "-150%" }}
           animate={{ y: 0 }}
@@ -67,7 +67,7 @@ const About = () => {
         </motion.div>
         <div className={styles.team}>
           <div className={styles.teamBox}>
-            <img src="/darkfade1.png" alt="" />
+            <img src="/deepfade.png" alt="deep fade logo" />
             <p>
               SAID <br />
               TAIBI

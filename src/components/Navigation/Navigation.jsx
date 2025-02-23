@@ -5,20 +5,20 @@ import { useTranslation } from "react-i18next";
 import { AiOutlineMenu, AiFillInstagram, AiOutlineClose } from "react-icons/ai";
 import { FaTwitter, FaFacebookF, FaYoutube } from "react-icons/fa";
 import { FiTwitter, FiFacebook, FiYoutube, FiInstagram } from "react-icons/fi";
-import axios from 'axios'
-import {siteUrl} from '../../App'
+// import axios from 'axios'
+// import {siteUrl} from '../../App'
 
 const Navigation = () => {
   const [t, i18n] = useTranslation();
   const [accounts,setAccounts] = useState({twitter:'',facebook:'',youtube:'',instagram:''})
-  const fetchAccounts = async () => {
-    const res = await axios.get(`${siteUrl}/darkfade/social-media`)
-    const data = await res.data
-    setAccounts(data)
-  }
-  useEffect(()=> {
-    fetchAccounts()
-  },[])
+  // const fetchAccounts = async () => {
+  //   const res = await axios.get(`${siteUrl}/darkfade/social-media`)
+  //   const data = await res.data
+  //   setAccounts(data)
+  // }
+  // useEffect(()=> {
+  //   fetchAccounts()
+  // },[])
   const language_change = () => {
     const language_list = document.querySelector("#language_list");
     language_list.style.display === "block"
@@ -48,8 +48,8 @@ const Navigation = () => {
       const lang = localStorage.getItem("language")
       i18n.changeLanguage(lang)
     } else {
-      localStorage.setItem("language", "fr")
-      i18n.changeLanguage("fr")
+      localStorage.setItem("language", "it")
+      i18n.changeLanguage("it")
     }
   }, []);
 
@@ -57,9 +57,9 @@ const Navigation = () => {
     <div className="app">
       <div className={styles.nav_top}>
         <img
-          src="/darkfade.png"
-          alt="darkfade logo"
-          aria-label="darkfade logo"
+          src="/deepfade.png"
+          alt="deepfade logo"
+          aria-label="deepfade logo"
           className={styles.nav_top_logo}
         />
         <button onClick={() => showNavList()}>
@@ -80,9 +80,9 @@ const Navigation = () => {
               </NavLink>
             </li>
             <li>
-              <NavLink to={`/appointment`} onClick={() => hideNavList()}>
+              {/* <NavLink to={`/appointment`} onClick={() => hideNavList()}>
                 {t("appointment")}
-              </NavLink>
+              </NavLink> */}
             </li>
             <li>
               <NavLink to={`/about`} onClick={() => hideNavList()}>
@@ -105,14 +105,14 @@ const Navigation = () => {
                 >
                   English
                 </li>
-                <li
+                {/* <li
                   onClick={() => {
                     i18n.changeLanguage("fr");
                     localStorage.setItem("language", "fr");
                   }}
                 >
                   Française
-                </li>
+                </li> */}
                 <li
                   onClick={() => {
                     i18n.changeLanguage("it");
@@ -159,9 +159,9 @@ const Navigation = () => {
       <div className="app_nav">
         <div className={styles.nav_start}>
           <img
-            src="/darkfade.png"
-            alt="darkfade logo"
-            aria-label="darkfade logo"
+            src="/deepfade.png"
+            alt="deepfade logo"
+            aria-label="deepfade logo"
             className={styles.nav_start_logo}
           />
         </div>
@@ -173,12 +173,12 @@ const Navigation = () => {
                 <span className={styles.nav_link_text}>{t("home")}</span>
               </NavLink>
             </li>
-            <li>
+            {/* <li>
               <NavLink to={`/appointment`}>
                 <span className={styles.nav_link_bg}></span>
                 <span className={styles.nav_link_text}>{t("appointment")}</span>
               </NavLink>
-            </li>
+            </li> */}
             <li>
               <NavLink to={`/about`}>
                 <span className={styles.nav_link_bg}></span>
@@ -205,14 +205,14 @@ const Navigation = () => {
                 >
                   English
                 </li>
-                <li
+                {/* <li
                   onClick={() => {
                     i18n.changeLanguage("fr");
                     localStorage.setItem("language", "fr");
                   }}
                 >
                   Française
-                </li>
+                </li> */}
                 <li
                   onClick={() => {
                     i18n.changeLanguage("it");

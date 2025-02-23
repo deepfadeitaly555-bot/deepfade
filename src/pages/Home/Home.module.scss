@@ -68,15 +68,15 @@
   .getOffreBox {
     text-align: center;
     .getOffreLogo {
-      width: rem(70);
+      width: rem(100);
     }
     .getOffreLogoText {
       color: $light;
       text-shadow: 0 0 rem(2) $dark;
       user-select: none;
       font: {
-        size: rem(24);
-        weight:400;
+        size: rem(30);
+        weight:600;
       }
     }
     .getOffreAddress {

@@ -1,7 +1,7 @@
 import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
 import translationEn from './locale/en.json'
-import translationFr from './locale/fr.json'
+// import translationFr from './locale/fr.json'
 import translationIt from './locale/it.json'
 import LanguageDetector from 'i18next-browser-languagedetector';
 
@@ -9,9 +9,9 @@ const resources = {
   en: {
     translation: translationEn
   },
-  fr: {
-    translation: translationFr
-  },
+  // fr: {
+  //   translation: translationFr
+  // },
   it: {
     translation: translationIt
   }
@@ -22,7 +22,7 @@ i18n
   .use(initReactI18next)
   .init({
     resources,
-    lng: "fr",
+    lng: "it",
     interpolation: {
       escapeValue: false
     },

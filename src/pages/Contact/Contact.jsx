@@ -1,12 +1,13 @@
 import React, { useState, useEffect } from "react";
 import styles from "./Contact.module.scss";
 import { useTranslation } from "react-i18next";
-import { siteUrl } from "../../App";
+// import { siteUrl } from "../../App";
 import SuccessMsg from "../../components/SuccessMsg/SuccessMsg";
 import axios from "axios";
 import { motion } from "framer-motion";
 import { animateScroll } from "react-scroll";
 
+const siteUrl = `https://saidtaibi.pythonanywhere.com`;
 const Contact = () => {
   const [t, i18n] = useTranslation();
   const image_area = "darkfade contact info logo";
@@ -29,15 +30,15 @@ const Contact = () => {
       .then((res) => setShowMsg(true))
       .catch((err) => console.log("Somtiong Is Wrong!"));
   };
-  const fetchData = async () => {
-    const res = await axios.get(`${siteUrl}/darkfade/my-data`);
-    const resData = await res.data;
-    setData(resData);
-  };
-  useEffect(() => {
-    fetchData();
-    console.log(data.address);
-  }, []);
+  // const fetchData = async () => {
+  //   const res = await axios.get(`${siteUrl}/darkfade/my-data`);
+  //   const resData = await res.data;
+  //   setData(resData);
+  // };
+  // useEffect(() => {
+  //   fetchData();
+  //   console.log(data.address);
+  // }, []);
   useEffect(() => {
     animateScroll.scrollToTop({
       duration: 0,
@@ -54,17 +55,17 @@ const Contact = () => {
           transition={{ duration: 1 }}
         >
           <img
-            src="/darkfade1.png"
+            src="/deepfade.png"
             className={styles.contactInfoImage}
             alt={image_area}
             aria-label={image_area}
           />
-          <div className={styles.contactInfoLogoText}>DARK FADE</div>
+          <div className={styles.contactInfoLogoText}>DEEP FADE</div>
           <address className={styles.contactInfoAddress}>
-            {data.address}
+          44 Rue Carnot, 02400 Château-Thierry
           </address>
           <a href="tel:+212630034545" className={styles.contactInfoPhone}>
-            +{data.phone}
+          +212 6 30 03 45 45
           </a>
         </motion.div>
       </div>

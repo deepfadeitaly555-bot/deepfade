@@ -1,10 +1,10 @@
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import styles from "./Slider.module.scss";
 import { useTranslation } from "react-i18next";
 import { Navigation, Pagination, Scrollbar, A11y } from "swiper";
 
 import { Swiper, SwiperSlide } from "swiper/react";
-import { siteUrl } from "../../App";
+// import { siteUrl } from "../../App";
 
 // Import Swiper styles
 import "swiper/css";
@@ -12,18 +12,73 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 // import "swiper/css/scrollbar";
 
+import image1 from "../../assets/coupes/1.jpeg";
+import image2 from "../../assets/coupes/2.jpeg";
+import image3 from "../../assets/coupes/3.jpeg";
+import image4 from "../../assets/coupes/4.jpeg";
+import image5 from "../../assets/coupes/5.jpeg";
+import image6 from "../../assets/coupes/6.jpeg";
+import image7 from "../../assets/coupes/7.jpeg";
+import image8 from "../../assets/coupes/8.jpeg";
+import image9 from "../../assets/coupes/9.jpeg";
+import image10 from "../../assets/coupes/10.jpeg";
 
+const sliderImages = [
+  {
+    id: 1,
+    name: "coupe 1",
+    image: image1,
+  },
+  {
+    id: 2,
+    name: "coupe 1",
+    image: image2,
+  },
+  {
+    id: 3,
+    name: "coupe 1",
+    image: image3,
+  },
+  {
+    id: 4,
+    name: "coupe 1",
+    image: image4,
+  },
+  {
+    id: 5,
+    name: "coupe 1",
+    image: image5,
+  },
+  {
+    id: 6,
+    name: "coupe 1",
+    image: image6,
+  },
+  {
+    id: 7,
+    name: "coupe 1",
+    image: image7,
+  },
+  {
+    id: 8,
+    name: "coupe 1",
+    image: image8,
+  },
+  {
+    id: 9,
+    name: "coupe 1",
+    image: image9,
+  },
+  {
+    id: 10,
+    name: "coupe 1",
+    image: image10,
+  }
+]
 const Slider = () => {
   const { t, i18n } = useTranslation()
-  const [images,setImages] = useState([])
-  const fetchImages = async () => {
-    const res = await fetch(`${siteUrl}/darkfade/slider/list`,{
-      method: 'GET',
-      headers: {'Content-Type': 'application/json'}
-    })
-    const data = await res.json()
-    setImages(await data)
-  }
+  const [images, setImages] = useState(sliderImages)
+  
   const imagesNum = () => {
     // grid >> 540px	720px	960px	1140px	1320px
     if (window.innerWidth < 540) {
@@ -34,9 +89,9 @@ const Slider = () => {
       return 3
     }
   }
-  useEffect(()=>  {
-    fetchImages()
-  },[])
+  // useEffect(()=>  {
+  //   fetchImages()
+  // },[])
   return (
     <div className={styles.slider} id="slider">
       <h3 className={styles.title3}>{t("slider_title")}</h3>
