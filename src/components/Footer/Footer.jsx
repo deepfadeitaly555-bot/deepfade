@@ -42,9 +42,9 @@ const Footer = () => {
           <li>
             <Link to="/contact">{t("contact")}</Link>
           </li>
-          <li>
+          {/* <li>
             <Link to="/appointment">{t("appointment")}</Link>
-          </li>
+          </li> */}
         </ul>
       </div>
       <div className={styles.footerEnd}>
