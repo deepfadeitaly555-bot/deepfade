@@ -12,7 +12,12 @@ import { MdEmail, MdOutlineEmail } from "react-icons/md";
 
 const Navigation = () => {
   const [t, i18n] = useTranslation();
-  const [accounts,setAccounts] = useState({twitter:'',facebook:'',youtube:'',instagram:''})
+  const [accounts,setAccounts] = useState({
+    whatsapp:'http://wa.me/393347345266',
+    facebook:'https://www.facebook.com/profile.php?id=61569447684913&locale=fr_FR',
+    email:'deepfadeitaly@gmail.com',
+    instagram:'https://www.instagram.com/deepfade_?igsh=c21xbmdhd3JrazFt'
+  })
   // const fetchAccounts = async () => {
   //   const res = await axios.get(`${siteUrl}/darkfade/social-media`)
   //   const data = await res.data
@@ -135,7 +140,7 @@ const Navigation = () => {
         <div className={styles.navlist_end}>
           <ul>
             <li>
-              <a href={accounts.twitter}>
+              <a href={accounts.whatsapp}>
                 <FaWhatsapp />
               </a>
             </li>
@@ -145,7 +150,7 @@ const Navigation = () => {
               </a>
             </li>
             <li>
-              <a href={accounts.youtube}>
+              <a href={accounts.email}>
                 <MdEmail />
               </a>
             </li>
@@ -234,7 +239,7 @@ const Navigation = () => {
         <div className={styles.nav_end}>
           <ul className={styles.socialMedia}>
             <li>
-              <a href={accounts.twitter}>
+              <a href={accounts.whatsapp}>
                 <span className={styles.socialMedia_icons1}>
                   <IoLogoWhatsapp />
                 </span>
@@ -254,7 +259,7 @@ const Navigation = () => {
               </a>
             </li>
             <li>
-              <a href={accounts.youtube}>
+              <a href={accounts.email}>
                 <span className={styles.socialMedia_icons1}>
                   <MdEmail />
                 </span>

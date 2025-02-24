@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import styles from "./Slider.module.scss";
 import { useTranslation } from "react-i18next";
 import { Navigation, Pagination, Scrollbar, A11y } from "swiper";
@@ -78,8 +78,9 @@ const sliderImages = [
 const Slider = () => {
   const { t, i18n } = useTranslation()
   const [images, setImages] = useState(sliderImages)
+  const [imagesNum, setImagesNum] = useState(3)
   
-  const imagesNum = () => {
+  const imagesNumConcat = () => {
     // grid >> 540px	720px	960px	1140px	1320px
     if (window.innerWidth < 540) {
       return 1
@@ -89,9 +90,18 @@ const Slider = () => {
       return 3
     }
   }
-  // useEffect(()=>  {
-  //   fetchImages()
-  // },[])
+  useEffect(() => {
+    const handleResize = () => {
+      setImagesNum(imagesNumConcat());
+    };
+
+    handleResize(); // Set initial value
+    window.addEventListener("resize", handleResize);
+
+    return () => {
+      window.removeEventListener("resize", handleResize);
+    };
+  }, []);
   return (
     <div className={styles.slider} id="slider">
       <h3 className={styles.title3}>{t("slider_title")}</h3>
@@ -99,7 +109,7 @@ const Slider = () => {
         // install Swiper modules
         modules={[Navigation, Pagination, Scrollbar, A11y]}
         spaceBetween={50}
-        slidesPerView={imagesNum()}
+        slidesPerView={imagesNum}
         navigation
         pagination={{ clickable: true }}
         scrollbar={{ draggable: true }}

@@ -29,6 +29,7 @@
       color: $light;
     }
   }
+  // text-align: center;
   img {
     width: rem(60);
     height: rem(60);
@@ -50,6 +51,7 @@
   }
   @media(max-width: $sm) {
     padding: rem(20);
+    
     .footerStart {
       grid-column-start: 1;
       grid-column-end: 4;

@@ -64,8 +64,8 @@ const Contact = () => {
           <address className={styles.contactInfoAddress}>
           44 Rue Carnot, 02400 Château-Thierry
           </address>
-          <a href="tel:+212630034545" className={styles.contactInfoPhone}>
-          +212 6 30 03 45 45
+          <a href="tel:+000000000000" className={styles.contactInfoPhone}>
+          +000 00 00 00 00 00
           </a>
         </motion.div>
       </div>
