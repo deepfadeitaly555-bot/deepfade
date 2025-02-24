@@ -60,11 +60,11 @@ const Home = () => {
             className={styles.getOffreLogo}
             alt="darkfade logo image"
           />
-          <div className={styles.getOffreLogoText}>DEEP FADE</div>
+          <div className={styles.getOffreLogoText}>DEEPFADE</div>
           <address className={styles.getOffreAddress}>
-            44 Rue Carnot, 02400 Château-Thierry
+          Via Roma 39, Rosà 36027 Veneto , Italy
           </address>
-          <div className={styles.getOffrePhone}>+212 6 30 03 45 45</div>
+          <div className={styles.getOffrePhone}>+39 334 734 5266</div>
           <Link to="/appointment" className={styles.getOffreBtn}>
             {t("get_offre_btn")}
           </Link>
