@@ -30,15 +30,6 @@ const Contact = () => {
       .then((res) => setShowMsg(true))
       .catch((err) => console.log("Somtiong Is Wrong!"));
   };
-  // const fetchData = async () => {
-  //   const res = await axios.get(`${siteUrl}/darkfade/my-data`);
-  //   const resData = await res.data;
-  //   setData(resData);
-  // };
-  // useEffect(() => {
-  //   fetchData();
-  //   console.log(data.address);
-  // }, []);
   useEffect(() => {
     animateScroll.scrollToTop({
       duration: 0,
@@ -62,10 +53,10 @@ const Contact = () => {
           />
           <div className={styles.contactInfoLogoText}>DEEP FADE</div>
           <address className={styles.contactInfoAddress}>
-          44 Rue Carnot, 02400 Château-Thierry
+          Via Roma 39, Rosà 36027 Veneto , Italy
           </address>
           <a href="tel:+000000000000" className={styles.contactInfoPhone}>
-          +000 00 00 00 00 00
+          +39 334 734 5266
           </a>
         </motion.div>
       </div>
