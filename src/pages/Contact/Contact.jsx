@@ -51,7 +51,7 @@ const Contact = () => {
             alt={image_area}
             aria-label={image_area}
           />
-          <div className={styles.contactInfoLogoText}>DEEP FADE</div>
+          <div className={styles.contactInfoLogoText}>DEEPFADE</div>
           <address className={styles.contactInfoAddress}>
           Via Roma 39, Rosà 36027 Veneto , Italy
           </address>

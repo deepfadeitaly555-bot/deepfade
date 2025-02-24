@@ -51,7 +51,7 @@ const About = () => {
           transition={{ duration: 1 }}
           className={styles.aboutTitle}
         >
-          {title}
+          {title.toLocaleUpperCase()}
         </motion.h1>
       </header>
       <section className={styles.ourTeam}>
@@ -70,8 +70,7 @@ const About = () => {
             
             <img src="/deepfade.png" alt="deep fade logo" />
             <p>
-              DEEP
-              FADE
+              DEEPFADE
             </p>
           </div>
         </div>

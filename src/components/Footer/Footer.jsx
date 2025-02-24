@@ -19,20 +19,12 @@ const Footer = () => {
     email: "deepfadeitaly@gmail.com",
     email_link: "deepfadeitaly@gmail.com",
   });
-  // const fetchData = async () => {
-  //   const res = await axios.get(`${siteUrl}/darkfade/my-data`);
-  //   const resData = await res.data;
-  //   setData(resData);
-  // };
-  // useEffect(() => {
-  //   fetchData();
-  // }, []);
   return (
     <footer className={styles.footer}>
       <div className={styles.footerStart}>
         <img src="/deepfade.png" alt="darkfade logo footer" />
         <div className={styles.footerCopyright}>
-          Copyright © {time.getFullYear()} DarkFade.
+          Copyright © {time.getFullYear()} DEEPFADE.
         </div>
       </div>
       <div className={styles.footerMiddle}>
@@ -43,9 +35,6 @@ const Footer = () => {
           <li>
             <Link to="/contact">{t("contact")}</Link>
           </li>
-          {/* <li>
-            <Link to="/appointment">{t("appointment")}</Link>
-          </li> */}
         </ul>
       </div>
       <div className={styles.footerEnd}>
