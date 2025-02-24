@@ -12,10 +12,10 @@ const MyRouter = () => {
   return (
     <Route path='/' element={<Navigation />}>
       <Route index element={<Home />} />
-      <Route path='/appointment' element={<Appointment />} />
+      {/* <Route path='/appointment' element={<Appointment />} /> */}
       <Route path='/about' element={<About />} />
       <Route path='/contact' element={<Contact />} />
-      <Route path='/cart' element={<Cart />} />
+      {/* <Route path='/cart' element={<Cart />} /> */}
       <Route path="*" element={<NoPage />} />
     </Route>
   )

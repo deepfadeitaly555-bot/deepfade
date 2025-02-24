@@ -84,10 +84,12 @@ const Slider = () => {
     // grid >> 540px	720px	960px	1140px	1320px
     if (window.innerWidth < 540) {
       return 1
-    } else if (window.innerWidth > 540 && window.innerWidth < 960) {
+    } else if (window.innerWidth >= 540 && window.innerWidth < 960) {
       return 2
-    } else  {
+    } else if (window.innerWidth >= 960 && window.innerWidth < 1200) {
       return 3
+    } else  {
+      return 4
     }
   }
   useEffect(() => {
@@ -111,13 +113,14 @@ const Slider = () => {
         spaceBetween={50}
         slidesPerView={imagesNum}
         navigation
-        pagination={{ clickable: true }}
+        // pagination={{ clickable: false }}
         scrollbar={{ draggable: true }}
         loop
       >
         {images.map(el=> {
           return <SwiperSlide key={el.id}>
             <img className={styles.sliderImage} src={el.image} alt={el.name} />
+            <h4 className={styles.serviceTitle}>service number {el.id}</h4>
           </SwiperSlide>
         })}
       </Swiper>

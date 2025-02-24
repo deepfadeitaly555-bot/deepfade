@@ -1,5 +1,10 @@
 @import "../../scss/variables";
 
+
+.nav_link_logo {
+  background-color: transparent !important;
+  text-decoration: none;
+}
 .nav_top {
   position: fixed;
   top: 0;
@@ -8,7 +13,8 @@
   align-items: center;
   justify-content: space-between;
   padding: 0 rem(30);
-  background-color: $dark;
+  background-color: $dark-trans;
+  // background-color: $dark;
   height: rem(60);
   box-shadow: 0 0 rem(2) $dark2;
   border-bottom-left-radius: rem(2);

@@ -37,64 +37,66 @@ const Contact = () => {
   }, [location.pathname]);
 
   return (
-    <div className={styles.contact}>
-      <div className={styles.contactInfo}>
-        <motion.div
-          className={styles.contactInfoBox}
-          initial={{ scale: 0 }}
-          animate={{ scale: 1 }}
-          transition={{ duration: 1 }}
-        >
-          <img
-            src="/deepfade.png"
-            className={styles.contactInfoImage}
-            alt={image_area}
-            aria-label={image_area}
-          />
-          <div className={styles.contactInfoLogoText}>DEEPFADE</div>
-          <address className={styles.contactInfoAddress}>
-          Via Roma 39, Rosà 36027 Veneto , Italy
-          </address>
-          <a href="tel:+000000000000" className={styles.contactInfoPhone}>
-          +39 334 734 5266
-          </a>
-        </motion.div>
+    <main id="content">
+      <div className={styles.contact}>
+        <div className={styles.contactInfo}>
+          <motion.div
+            className={styles.contactInfoBox}
+            initial={{ scale: 0 }}
+            animate={{ scale: 1 }}
+            transition={{ duration: 1 }}
+          >
+            <img
+              src="/deepfade.png"
+              className={styles.contactInfoImage}
+              alt={image_area}
+              aria-label={image_area}
+            />
+            <div className={styles.contactInfoLogoText}>DEEPFADE</div>
+            <address className={styles.contactInfoAddress}>
+            Via Roma, 39A, 36027 Rosà VI, Italy
+            </address>
+            <a href="tel:+000000000000" className={styles.contactInfoPhone}>
+            +39 334 734 5266
+            </a>
+          </motion.div>
+        </div>
+        <div className={styles.contactForm}>
+          <form onSubmit={addMessage} method="post">
+            <label htmlFor="contactName">{t("name")} *</label>
+            <input
+              type="text"
+              onChange={(e) => setName(e.target.value)}
+              name="name"
+              id="contactName"
+              autoComplete="off"
+              required
+            />
+            <label htmlFor="contactEmail">{t("email")} *</label>
+            <input
+              required
+              type="email"
+              name="email"
+              id="contactEmail"
+              autoComplete="off"
+              onChange={(e) => setEmail(e.target.value)}
+            />
+            <label htmlFor="contactMessage">{t("message")} *</label>
+            <textarea
+              name="message"
+              id="contactMessage"
+              cols="30"
+              autoComplete="off"
+              rows="5"
+              required
+              onChange={(e) => setMessage(e.target.value)}
+            ></textarea>
+            <button type="submit">{t("send")}</button>
+          </form>
+        </div>
+        <SuccessMsg showMsg={showMsg} editMsg={setShowMsg} />
       </div>
-      <div className={styles.contactForm}>
-        <form onSubmit={addMessage} method="post">
-          <label htmlFor="contactName">{t("name")} *</label>
-          <input
-            type="text"
-            onChange={(e) => setName(e.target.value)}
-            name="name"
-            id="contactName"
-            autoComplete="off"
-            required
-          />
-          <label htmlFor="contactEmail">{t("email")} *</label>
-          <input
-            required
-            type="email"
-            name="email"
-            id="contactEmail"
-            autoComplete="off"
-            onChange={(e) => setEmail(e.target.value)}
-          />
-          <label htmlFor="contactMessage">{t("message")} *</label>
-          <textarea
-            name="message"
-            id="contactMessage"
-            cols="30"
-            autoComplete="off"
-            rows="5"
-            required
-            onChange={(e) => setMessage(e.target.value)}
-          ></textarea>
-          <button type="submit">{t("send")}</button>
-        </form>
-      </div>
-      <SuccessMsg showMsg={showMsg} editMsg={setShowMsg} />
-    </div>
+    </main>
   );
 };
 

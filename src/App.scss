@@ -11,6 +11,7 @@
 }
 body {
   scroll-behavior: smooth;
+  background-color: $dark;
   @include scrollbar-style();
 }
 
@@ -24,7 +25,7 @@ body {
     left: 0;
     width: rem(275);
     height: 100vh;
-    background-color: $dark;
+    background-color: $dark-trans;
     color: $light;
     display: grid;
     grid-template-columns: 1fr;
@@ -32,10 +33,12 @@ body {
     z-index: 1000;
   }
   &_content {
-    width: calc(100% - rem(275));
+    // width: calc(100% - rem(275));
+    width: calc(100%);
     position: relative;
     top: 0;
-    left: rem(275);
+    // left: rem(275);
+    left: rem(0);
   }
   @media (max-width: $lg) {
     $nav-height: 64;
@@ -59,5 +62,16 @@ a {
   display: none;
   right: -100%;
   transition: right 0.3s ease-in-out;
+}
+#content {
+  width: calc(100% - rem(275));
+  position: relative;
+  top: 0;
+  left: rem(275);
+  @media (max-width: $lg) {
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
 }
 

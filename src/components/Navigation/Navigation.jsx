@@ -67,12 +67,14 @@ const Navigation = () => {
   return (
     <div className="app">
       <div className={styles.nav_top}>
-        <img
-          src="/deepfade.png"
-          alt="deepfade logo"
-          aria-label="deepfade logo"
-          className={styles.nav_top_logo}
-        />
+        <NavLink to={`/`} className={styles.nav_link_logo}>
+          <img
+            src="/deepfade.png"
+            alt="deepfade logo"
+            aria-label="deepfade logo"
+            className={styles.nav_top_logo}
+          />
+        </NavLink>
         <button onClick={() => showNavList()}>
           <AiOutlineMenu />
         </button>
@@ -169,12 +171,14 @@ const Navigation = () => {
       ></div>
       <div className="app_nav">
         <div className={styles.nav_start}>
-          <img
-            src="/deepfade.png"
-            alt="deepfade logo"
-            aria-label="deepfade logo"
-            className={styles.nav_start_logo}
-          />
+          <NavLink to={`/`} className={styles.nav_link_logo}>
+            <img
+              src="/deepfade.png"
+              alt="deepfade logo"
+              aria-label="deepfade logo"
+              className={styles.nav_start_logo}
+            />
+          </NavLink>
         </div>
         <div className={styles.nav_middle}>
           <ul className={styles.nav_middle_pages}>
@@ -184,12 +188,6 @@ const Navigation = () => {
                 <span className={styles.nav_link_text}>{t("home")}</span>
               </NavLink>
             </li>
-            {/* <li>
-              <NavLink to={`/appointment`}>
-                <span className={styles.nav_link_bg}></span>
-                <span className={styles.nav_link_text}>{t("appointment")}</span>
-              </NavLink>
-            </li> */}
             <li>
               <NavLink to={`/about`}>
                 <span className={styles.nav_link_bg}></span>
@@ -216,14 +214,6 @@ const Navigation = () => {
                 >
                   English
                 </li>
-                {/* <li
-                  onClick={() => {
-                    i18n.changeLanguage("fr");
-                    localStorage.setItem("language", "fr");
-                  }}
-                >
-                  Française
-                </li> */}
                 <li
                   onClick={() => {
                     i18n.changeLanguage("it");

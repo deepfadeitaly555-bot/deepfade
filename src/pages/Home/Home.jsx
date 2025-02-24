@@ -37,17 +37,17 @@ const Home = () => {
   return (
     <div className={styles.home}>
       <header className={styles.header}>
-        <video autoPlay muted loop className={styles.header_video}>
+        <video autoPlay muted loop playsInline className={styles.header_video}>
           <source src="/darkfade.mp4" type="video/mp4" />
         </video>
         <a href="#" className={styles.video_btn_getAppoint}>
         {t("get_offre_btn")}
         </a>
-        <a href="#getOffre" className={styles.video_btn}>
+        <a href="#content" className={styles.video_btn}>
           <span className={styles.video_btn_2}></span>
         </a>
       </header>
-      <section className={styles.getOffre} id="getOffre">
+      {/* <section className={styles.getOffre} id="getOffre">
         <motion.div
           ref={ref}
           animate={controls}
@@ -62,16 +62,18 @@ const Home = () => {
           />
           <div className={styles.getOffreLogoText}>DEEPFADE</div>
           <address className={styles.getOffreAddress}>
-          Via Roma 39, Rosà 36027 Veneto , Italy
+          Via Roma, 39A, 36027 Rosà VI, Italy
           </address>
           <div className={styles.getOffrePhone}>+39 334 734 5266</div>
           <Link to="/appointment" className={styles.getOffreBtn}>
             {t("get_offre_btn")}
           </Link>
         </motion.div>
-      </section>
-      <Slider />
-      <Footer />
+      </section> */}
+      <main className={styles.content} id="content">
+        <Slider />
+        <Footer />
+      </main>
     </div>
   );
 };
