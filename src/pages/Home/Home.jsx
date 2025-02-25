@@ -37,15 +37,17 @@ const Home = () => {
   return (
     <div className={styles.home}>
       <header className={styles.header}>
+        <div className={styles.video_box}>
         <video autoPlay muted loop playsInline className={styles.header_video}>
           <source src="/darkfade.mp4" type="video/mp4" />
         </video>
         <a href="#" className={styles.video_btn_getAppoint}>
         {t("get_offre_btn")}
         </a>
-        {/* <a href="#content" className={styles.video_btn}>
+        <a href="#content" className={styles.video_btn}>
           <span className={styles.video_btn_2}></span>
-        </a> */}
+        </a>
+        </div>
       </header>
       {/* <section className={styles.getOffre} id="getOffre">
         <motion.div
