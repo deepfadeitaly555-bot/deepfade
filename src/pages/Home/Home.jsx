@@ -7,6 +7,7 @@ import { motion, useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import { animateScroll } from "react-scroll";
 import Footer from "../../components/Footer/Footer";
+import FAQ from "../../components/FAQ/FAQ";
 
 const textVariants = {
   startIn: {
@@ -74,6 +75,7 @@ const Home = () => {
       </section> */}
       <main className={styles.content} id="content">
         <Slider />
+        <FAQ />
         <Footer />
       </main>
     </div>

@@ -1,0 +1,15 @@
+@import "../../scss/variables.scss";
+
+.faq {
+    background-color: $dark;
+    padding: rem(50);
+    color: $light;
+    text-align: center;
+    h2 {
+        font: {
+            size: rem(30);
+            weight: 600;
+        }
+    }
+    margin: 0;
+}

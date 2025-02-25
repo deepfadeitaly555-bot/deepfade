@@ -118,7 +118,7 @@ const Slider = () => {
         loop
         >
         {images.map(el=> {
-          return <SwiperSlide key={el.id}>
+          return <SwiperSlide key={el.id} className={styles.sliderSlide}>
             <img className={styles.sliderImage} src={el.image} alt={el.name} />
             <h4 className={styles.serviceTitle}>service number {el.id}</h4>
           </SwiperSlide>

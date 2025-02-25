@@ -34,7 +34,9 @@ const Footer = () => {
           </li>
           <li>
             <Link to="/contact">{t("contact")}</Link>
-          </li>
+          </li><a href="#content" className={styles.video_btn}>
+          <span className={styles.video_btn_2}></span>
+        </a>
         </ul>
       </div>
       <div className={styles.footerEnd}>

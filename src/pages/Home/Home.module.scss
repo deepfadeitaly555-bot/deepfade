@@ -43,14 +43,15 @@
 
   .video_btn_getAppoint {
     position: absolute;
-    top: 50%;
+    top: 65%;
     left: 50%;
     z-index: 1;
     transform: translate(-50%, -50%);
-    background-color: #ffffff63;
+    background-color: #ffffff66;
+    backdrop-filter: blur(rem(10));
     color: #ffffff;
     padding: rem(10) rem(20);
-    border: rem(1) solid $light;
+    // border: rem(1) solid $light;
     text-shadow: 0 0 rem(4) $dark, 0 0 rem(2) $dark;
     border-radius: rem(6);
     font: 600 rem(16) 'Poppins', sans-serif;
