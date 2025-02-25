@@ -75,7 +75,7 @@ const Home = () => {
       </section> */}
       <main className={styles.content} id="content">
         <Slider />
-        <FAQ />
+        {/* <FAQ /> */}
         <Footer />
       </main>
     </div>
