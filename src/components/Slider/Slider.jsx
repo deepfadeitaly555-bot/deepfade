@@ -116,7 +116,7 @@ const Slider = () => {
         // pagination={{ clickable: false }}
         scrollbar={{ draggable: true }}
         loop
-      >
+        >
         {images.map(el=> {
           return <SwiperSlide key={el.id}>
             <img className={styles.sliderImage} src={el.image} alt={el.name} />
