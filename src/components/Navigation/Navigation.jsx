@@ -15,7 +15,7 @@ const Navigation = () => {
   const [accounts,setAccounts] = useState({
     whatsapp:'http://wa.me/393347345266',
     facebook:'https://www.facebook.com/profile.php?id=61569447684913&locale=fr_FR',
-    email:'deepfadeitaly@gmail.com',
+    email:'mailto:deepfadeitaly@gmail.com',
     instagram:'https://www.instagram.com/deepfade_?igsh=c21xbmdhd3JrazFt'
   })
   // const fetchAccounts = async () => {

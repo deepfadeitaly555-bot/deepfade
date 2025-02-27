@@ -17,8 +17,8 @@
       text-align: center;
       filter: brightness(0.7);
       img {
-        width: rem(70);
-        height: rem(70);
+        max-width: rem(200);
+        // height: rem(70);
       }
       .contactInfoLogoText {
         font: {

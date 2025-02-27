@@ -47,12 +47,13 @@ const Contact = () => {
             transition={{ duration: 1 }}
           >
             <img
-              src="/deepfade.png"
+              src="/deepfade1.png"
               className={styles.contactInfoImage}
               alt={image_area}
               aria-label={image_area}
             />
-            <div className={styles.contactInfoLogoText}>DEEPFADE</div>
+            {/* <div className={styles.contactInfoLogoText}>DEEPFADE</div> */}
+            <br />
             <address className={styles.contactInfoAddress}>
             Via Roma, 39A, 36027 Rosà VI, Italy
             </address>

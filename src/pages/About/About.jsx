@@ -68,11 +68,8 @@ const About = () => {
           </motion.div>
           <div className={styles.team}>
             <div className={styles.teamBox}>
-              
-              <img src="/deepfade.png" alt="deep fade logo" />
-              <p>
-                DEEPFADE
-              </p>
+              <img src="/deepfade.png" className={styles.teamBoxImg} alt="deep fade logo" /><br />
+              <img src="/deepfade1.png" alt="deep fade logo" />
             </div>
           </div>
         </section>
