@@ -8,6 +8,7 @@ import { useInView } from "react-intersection-observer";
 import { animateScroll } from "react-scroll";
 import Footer from "../../components/Footer/Footer";
 import FAQ from "../../components/FAQ/FAQ";
+import Maps from "../../components/Maps/Maps";
 
 const textVariants = {
   startIn: {
@@ -76,6 +77,7 @@ const Home = () => {
       <main className={styles.content} id="content">
         <Slider />
         {/* <FAQ /> */}
+        <Maps />
         <Footer />
       </main>
     </div>

@@ -1,0 +1,11 @@
+@import "../../scss/variables.scss";
+.maps {
+    background-color: $dark;
+    text-align: center;
+    &_iframe {
+        // width: 90%;
+        border: 2px solid $dark2;
+        border-radius: 6px;
+        margin: 0 auto;
+    }
+}

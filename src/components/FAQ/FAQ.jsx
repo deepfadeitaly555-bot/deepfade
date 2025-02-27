@@ -1,27 +1,35 @@
 import React from 'react';
 import styles from './FAQ.module.scss';
 
+const data = [
+    {
+        id: 1,
+        question: 'Question 1',
+        answer: 'Answer 1'
+    },
+    {
+        id: 2,
+        question: 'Question 2',
+        answer: 'Answer 2'
+    },
+    {
+        id: 3,
+        question: 'Question 3',
+        answer: 'Answer 3'
+    }
+]
+
 const FAQ = () => {
     return (
         <div className={styles.faq}>
-            <h1>FAQ</h1>
-            <div className={styles.faqContent}>
-                <div className={styles.faqItem}>
-                    <h3>Question 1</h3>
-                    <p>Answer 1</p>
-                </div>
-                <div className={styles.faqItem}>
-                    <h3>Question 2</h3>
-                    <p>Answer 2</p>
-                </div>
-                <div className={styles.faqItem}>
-                    <h3>Question 3</h3>
-                    <p>Answer 3</p>
-                </div>
-                <div className={styles.faqItem}>
-                    <h3>Question 4</h3>
-                    <p>Answer 4</p>
-                </div>
+            <h1 className={styles.faq_title}>FAQ</h1>
+            <div className={styles.faq_content}>
+                {data.map((item) => (
+                    <div className={styles.faq_item} key={item.id}>
+                        <h3 className={styles.faq_item_question}>{item.question}</h3>
+                        <p className={styles.faq_item_answer}>{item.answer}</p>
+                    </div>
+                ))}
             </div>
         </div>
     );

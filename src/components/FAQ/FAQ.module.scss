@@ -5,11 +5,22 @@
     padding: rem(50);
     color: $light;
     text-align: center;
-    h2 {
+    margin: 0;
+    &_title {
         font: {
             size: rem(30);
             weight: 600;
         }
     }
-    margin: 0;
+    &_content {
+        
+    }
+    &_item {
+        &_question {
+
+        }
+        &_answer {
+
+        }
+    }
 }
