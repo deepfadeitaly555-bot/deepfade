@@ -9,6 +9,7 @@ import { animateScroll } from "react-scroll";
 import Footer from "../../components/Footer/Footer";
 import FAQ from "../../components/FAQ/FAQ";
 import Maps from "../../components/Maps/Maps";
+import OurIdentity from "../../components/OurIdentity/OurIdentity";
 
 const textVariants = {
   startIn: {
@@ -75,6 +76,7 @@ const Home = () => {
         </motion.div>
       </section> */}
       <main className={styles.content} id="content">
+        <OurIdentity />
         <Slider />
         {/* <FAQ /> */}
         <Maps />

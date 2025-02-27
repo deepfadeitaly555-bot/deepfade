@@ -1,37 +1,80 @@
 @import "../../scss/variables";
 
 .slider {
-  padding: rem(50) rem(10);
+  padding: rem(50) rem(16); // 50px and 10px converted to rem assuming base font-size is 16px
   z-index: 1;
   background-color: $dark;
 }
+
 .sliderSlide {
   background-color: $dark2;
-  border-radius: rem(10);
+  border-radius: rem(10); // 10px converted to rem
   border: 2px solid $dark2;
-  padding: rem(15);
+  padding: rem(15); // 15px converted to rem
   cursor: grab;
 }
+
 .sliderImage {
   // cursor: grab;
   width: 100%;
-  border-radius: rem(10);
+  border-radius: 0.625rem; // 10px converted to rem
 }
+
 .title3 {
-  color: #fff;
-  margin: rem(10) 0;
-  padding: rem(20) 0 rem(50) 0;
+  font-size: 3rem;
+  padding: rem(50) rem(20); // 50px and 20px converted to rem
+  font-weight: bold;
+  // color: #444;
+  text-transform: uppercase;
+  margin: 0;
   text-align: center;
-  font-size: rem(40);
-  font-weight: 600;
+  position: relative;
+  // padding: 0 0 1rem 0;
+  width: 100%;
+  text-align: center;
+  span {
+    background: linear-gradient(to right, $light, $gray);
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    padding: 0 1rem;
+    width: rem(150);
+    text-align: center;
+    @media (max-width: $sm) {
+      width: rem(80);
+    }
+  }
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: calc(44% - rem(150));
+    height: 1px;
+    background-color: gray;
+    @media (max-width: $sm) {
+      width: calc(44% - rem(100));
+    }
+  }
+
+  &::before {
+    left: 0;
+  }
+
+  &::after {
+    right: 0;
+  }
+
   @media screen and (max-width: $sm) {
-    font-size: rem(30);
+    font-size: rem(30); // 30px converted to rem
   }
 }
+
 .serviceTitle {
   color: #ffffff66;
-  padding: rem(10);
+  padding: rem(10); // 10px converted to rem
   text-align: center;
-  font-size: rem(22);
+  font-size: rem(22); // 22px converted to rem
   font-weight: 600;
 }

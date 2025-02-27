@@ -106,7 +106,11 @@ const Slider = () => {
   }, []);
   return (
     <div className={styles.slider} id="slider">
-      <h3 className={styles.title3}>{t("slider_title")}</h3>
+      <h3 className={styles.title3}>
+        <span className={styles.title3Span}>
+          <span className={styles.title3Span2}>{t("slider_title")}</span>
+        </span>
+      </h3>
       <Swiper
         // install Swiper modules
         modules={[Navigation, Pagination, Scrollbar, A11y]}
