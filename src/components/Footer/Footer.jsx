@@ -17,7 +17,7 @@ const Footer = () => {
     phone: "39 334 734 5266",
     phone_link: "http://wa.me/393347345266",
     email: "deepfadeitaly@gmail.com",
-    email_link: "deepfadeitaly@gmail.com",
+    email_link: "mailto:deepfadeitaly@gmail.com",
   });
   return (
     <footer className={styles.footer}>
