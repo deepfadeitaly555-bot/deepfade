@@ -8,10 +8,12 @@ import Contact from "./pages/Contact/Contact";
 // import Cart from "./pages/Cart/Cart";
 import NoPage from "./pages/NoPage/NoPage";
 import Navigation from "./components/Navigation/Navigation";
+import Cookies from "./components/Cookies/Cookies";
 
 // export const siteUrl = `https://saidtaibi.pythonanywhere.com`;
 
 function App() {
+  
   return (
     <div className="app">
       <BrowserRouter>
@@ -26,6 +28,7 @@ function App() {
           </Route>
         </Routes>
       </BrowserRouter>
+      <Cookies />
     </div>
   );
 }
