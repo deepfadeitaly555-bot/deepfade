@@ -52,33 +52,10 @@ const Home = () => {
         </a>
         </div>
       </header>
-      {/* <section className={styles.getOffre} id="getOffre">
-        <motion.div
-          ref={ref}
-          animate={controls}
-          initial="startIn"
-          variants={textVariants}
-          className={styles.getOffreBox}
-        >
-          <img
-            src="/deepfade.png"
-            className={styles.getOffreLogo}
-            alt="darkfade logo image"
-          />
-          <div className={styles.getOffreLogoText}>DEEPFADE</div>
-          <address className={styles.getOffreAddress}>
-          Via Roma, 39A, 36027 Rosà VI, Italy
-          </address>
-          <div className={styles.getOffrePhone}>+39 334 734 5266</div>
-          <Link to="/appointment" className={styles.getOffreBtn}>
-            {t("get_offre_btn")}
-          </Link>
-        </motion.div>
-      </section> */}
       <main className={styles.content} id="content">
         <OurIdentity />
         <Slider />
-        {/* <FAQ /> */}
+        <FAQ />
         <Maps />
         <Footer />
       </main>

@@ -7,20 +7,97 @@
     text-align: center;
     margin: 0;
     &_title {
-        font: {
-            size: rem(30);
-            weight: 600;
+        font-size: 3rem;
+        padding: rem(50) rem(20); // 50px and 20px converted to rem
+        font-weight: bold;
+        // color: #444;
+        text-transform: uppercase;
+        margin: 0;
+        text-align: center;
+        position: relative;
+        // padding: 0 0 1rem 0;
+        width: 100%;
+        text-align: center;
+        span {
+          background: linear-gradient(to right, $light, $gray);
+          color: transparent;
+          -webkit-background-clip: text;
+          background-clip: text;
+          padding: 0 1rem;
+          width: rem(150);
+          text-align: center;
+          @media (max-width: $sm) {
+            width: rem(80);
+          }
         }
-    }
+      
+        &::before,
+        &::after {
+          content: "";
+          position: absolute;
+          top: 50%;
+          width: calc(44% - rem(150));
+          height: 1px;
+          background-color: gray;
+          @media (max-width: $sm) {
+            width: calc(44% - rem(100));
+          }
+        }
+      
+        &::before {
+          left: 0;
+        }
+      
+        &::after {
+          right: 0;
+        }
+      
+        @media screen and (max-width: $sm) {
+          font-size: rem(30); // 30px converted to rem
+        }
+      }
     &_content {
-        
+        width: 90%;
+        margin: 0 auto;
+        // background-color: $dark2;
+        box-shadow: 0 0 rem(10) rgba(0, 0, 0, 0.5), 0 0 rem(20) rgba(0, 0, 0, 0.5);
     }
     &_item {
+        width: 100%;
+        margin: 0 auto;
         &_question {
-
+            padding: rem(20) rem(10);
+            opacity: 0.8;
+            font: {
+                size: rem(20);
+                weight: 600;
+            }
+            cursor: pointer;
+            color: $light;
+            border-bottom: 1px solid $gray;
+            @media (max-width: $sm) {
+                font-size: rem(16);
+            }
         }
         &_answer {
+            display: none;
+            padding: rem(20) rem(10);
+            color: $gray;
+            // text-align: justify;
+            font: {
+                size: rem(16);
+                weight: 400;
+            }
+            @media (max-width: $sm) {
+                font-size: rem(14);
+            }
 
         }
     }
+}
+
+.active {
+    display: block !important;
+    background: linear-gradient(to right,$dark, $dark2, $dark);
+
 }
