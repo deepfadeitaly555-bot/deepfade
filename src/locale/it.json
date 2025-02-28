@@ -29,5 +29,18 @@
   "add_new_service": "Aggiungi un servizio alla suite",
   "select_date_time": "Scelta di data e ora",
   "date_time_selected": "Data e ora selezionate",
-  "modifier": "Modificatore"
+  "modifier": "Modificatore",
+  "faq_title": "FAQ",
+  "faq_question_1": "Come posso prenotare un appuntamento?",
+  "faq_answer_1": "Per prenotare un appuntamento, basta cliccare sul pulsante 'Prenota un appuntamento' sul nostro sito web. Sarai reindirizzato alla nostra piattaforma di prenotazione online, dove potrai scegliere il servizio desiderato, la data e l'ora che preferisci, e il barbiere che preferisci. Una volta effettuata la selezione, riceverai un'email di conferma con tutti i dettagli del tuo appuntamento.",
+  "faq_question_2": "Quali servizi offrite?",
+  "faq_answer_2": "Presso DEEPFADE, offriamo una vasta gamma di servizi per soddisfare tutte le tue esigenze di parrucchiere. I nostri servizi includono tagli di capelli, rifiniture della barba, rasature, colorazione dei capelli e molto altro. Offriamo anche consulenze personalizzate per aiutarti a trovare il look perfetto per te. Il nostro team di esperti è qui per aiutarti a raggiungere lo stile che desideri e farti sentire al meglio.",
+  "faq_question_3": "Quanto costa un taglio di capelli?",
+  "faq_answer_3": "Il costo di un taglio di capelli presso DEEPFADE dipende dal servizio che scegli e dal barbiere che preferisci. Offriamo una gamma di servizi a prezzi diversi per adattarsi a tutti i budget. Puoi trovare maggiori informazioni sui nostri servizi e prezzi sul nostro sito web, o contattarci direttamente per ulteriori dettagli.",
+  "faq_question_4": "Offrite carte regalo?",
+  "faq_answer_4": "Sì, offriamo carte regalo che possono essere utilizzate per acquistare qualsiasi nostro servizio. Le nostre carte regalo sono il regalo perfetto per qualsiasi occasione, che sia un compleanno, un anniversario o semplicemente per dimostrare a qualcuno che ci tieni. Puoi acquistare una carta regalo online tramite il nostro sito web, o visitare il nostro salone per acquistarne una di persona.",
+  "faq_question_5": "Offrite pacchetti per matrimoni?",
+  "faq_answer_5": "Sì, offriamo pacchetti per matrimoni per sposi e testimoni che desiderano apparire al meglio nel loro giorno speciale. I nostri pacchetti per matrimoni includono una gamma di servizi, dai tagli di capelli e rasature alle rifiniture della barba e alla styling. Possiamo anche creare pacchetti su misura per soddisfare le tue esigenze e preferenze. Contattaci per maggiori informazioni sui nostri pacchetti per matrimoni e su come possiamo aiutarti a sembrare al meglio nel tuo giorno speciale.",
+  "faq_question_6": "Offrite sconti per studenti?",
+  "faq_answer_6": "Sì, offriamo sconti per studenti su servizi selezionati. Per usufruire del nostro sconto studenti, è sufficiente presentare il tuo tesserino studente quando visiti il nostro salone. Il nostro team sarà felice di aiutarti a scegliere il servizio giusto per te e applicare lo sconto al tuo conto. Vogliamo rendere facile per gli studenti apparire e sentirsi al meglio, quindi offriamo prezzi accessibili e servizi di alta qualità per adattarsi a tutti i budget."
 }

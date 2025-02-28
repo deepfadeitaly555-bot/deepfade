@@ -29,5 +29,18 @@
   "add_new_service": "Add a service to the suite",
   "select_date_time": "Choice of date & time",
   "date_time_selected": "Selected date and time",
-  "modifier": "Modifier"
+  "modifier": "Modifier",
+  "faq_title": "FAQ",
+  "faq_question_1": "How do I make an appointment?",
+  "faq_answer_1": "To make an appointment, simply click on the 'Make an appointment' button on our website. You will be redirected to our online booking platform, where you can choose the service you want, the date and time that suits you, and the barber you prefer. Once you have made your selection, you will receive a confirmation email with all the details of your appointment.",
+  "faq_question_2": "What services do you offer?",
+  "faq_answer_2": "At DEEPFADE, we offer a wide range of services to meet all your hairdressing needs. Our services include haircuts, beard trims, shaves, hair coloring, and more. We also offer personalized consultations to help you find the perfect look for you. Our team of experts is here to help you achieve the style you want and make you feel your best.",
+  "faq_question_3": "How much does a haircut cost?",
+  "faq_answer_3": "The cost of a haircut at DEEPFADE depends on the service you choose and the barber you prefer. We offer a range of services at different prices to suit all budgets. You can find more information about our services and prices on our website, or contact us directly for more details.",
+  "faq_question_4": "Do you offer gift cards?",
+  "faq_answer_4": "Yes, we offer gift cards that can be used to purchase any of our services. Our gift cards are the perfect gift for any occasion, whether it's a birthday, anniversary, or just to show someone you care. You can purchase a gift card online through our website, or visit our salon to buy one in person.",
+  "faq_question_5": "Do you offer wedding packages?",
+  "faq_answer_5": "Yes, we offer wedding packages for grooms and groomsmen who want to look their best on their special day. Our wedding packages include a range of services, from haircuts and shaves to beard trims and styling. We can also create bespoke packages to suit your needs and preferences. Contact us for more information about our wedding packages and how we can help you look your best on your wedding day.",
+  "faq_question_6": "Do you offer student discounts?",
+  "faq_answer_6": "Yes, we offer student discounts on selected services. To take advantage of our student discount, simply present your student ID when you visit our salon. Our team will be happy to help you choose the right service for you and apply the discount to your bill. We want to make it easy for students to look and feel their best, so we offer affordable prices and high-quality services to suit all budgets."
 }
