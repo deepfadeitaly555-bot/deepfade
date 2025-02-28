@@ -57,7 +57,7 @@ const Contact = () => {
             <address className={styles.contactInfoAddress}>
             Via Roma, 39A, 36027 Rosà VI, Italy
             </address>
-            <a href="tel:+000000000000" className={styles.contactInfoPhone}>
+            <a href="tel:+393347345266" className={styles.contactInfoPhone}>
             +39 334 734 5266
             </a>
           </motion.div>
