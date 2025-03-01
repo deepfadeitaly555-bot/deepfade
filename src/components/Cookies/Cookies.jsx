@@ -25,7 +25,7 @@ const Cookies = () => {
         <div className={styles.cookies}>
             <div className={styles.cookies_box}>
                 <p className={styles.cookies_text}>
-                    {t("cookie_consent")} <br /><br />
+                    <b>{t("cookie_consent")}</b> <br /><br />
                     {t("cookie_accept")}
                 </p>
                 <button
