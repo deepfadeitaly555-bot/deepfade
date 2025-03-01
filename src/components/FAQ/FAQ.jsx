@@ -29,11 +29,6 @@ const FAQ = () => {
             answer: t("faq_answer_4")
         },
         {
-            id: 5,
-            question: t("faq_question_5"),
-            answer: t("faq_answer_5")
-        },
-        {
             id: 6,
             question: t("faq_question_6"),
             answer: t("faq_answer_6")
@@ -47,7 +42,7 @@ const FAQ = () => {
     return (
         <div className={styles.faq}>
             <h1 className={styles.faq_title}>
-                <span>{t("faq_title")}</span>
+                {t("faq_title")}
             </h1>
             <div className={styles.faq_content}>
                 {data.map((item) => (

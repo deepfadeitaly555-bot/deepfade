@@ -3,73 +3,52 @@
 
 
 .ourIdentity {
-    background-color: $dark;
-    // padding: rem(50) rem(16); // 50px and 10px converted to rem assuming base font-size is 16px
+  background-color: $dark;
+  // padding: rem(50) rem(16); // 50px and 10px converted to rem assuming base font-size is 16px
 }
 
 .title3 {
-    font-size: 3rem;
-    padding: rem(50) rem(20); // 50px and 20px converted to rem
-    font-weight: bold;
-    // color: #444;
-    text-transform: uppercase;
-    margin: 0;
-    text-align: center;
-    position: relative;
-    // padding: 0 0 1rem 0;
-    width: 100%;
-    text-align: center;
-    span {
-      background: linear-gradient(to right, $light, $gray);
-      color: transparent;
-      -webkit-background-clip: text;
-      background-clip: text;
-      padding: 0 1rem;
-      width: rem(150);
-      text-align: center;
-      @media (max-width: $sm) {
-        width: rem(80);
-      }
-    }
-  
-    &::before,
-    &::after {
-      content: "";
-      position: absolute;
-      top: 50%;
-      width: calc(44% - rem(150));
-      height: 1px;
-      background-color: gray;
-      @media (max-width: $sm) {
-        width: calc(44% - rem(100));
-      }
-    }
-  
-    &::before {
-      left: 0;
-    }
-  
-    &::after {
-      right: 0;
-    }
-  
-    @media screen and (max-width: $sm) {
-      font-size: rem(30); // 30px converted to rem
-    }
+  font-size: 3rem;
+  padding: rem(50) rem(20); // 50px and 20px converted to rem
+  font-weight: bold;
+  background: linear-gradient(to right, $light, $gray);
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  text-transform: uppercase;
+  margin: 0;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  align-items: center;
+
+  &::before,
+  &::after {
+    flex: 1;
+    content: '';
+    padding-top: 1px;
+    background: linear-gradient(to right, $light, $gray);
+    margin: 10px;
   }
 
-  .text {
-    color: $light;
-    line-height: 1.5;
-    text-align: justify;
-    font-size: rem(20); // 16px converted to rem
-    // text-align: center;
-    margin-top: rem(20);
-    width: rem(900); // 500px converted to rem
-    max-width: 80%;
-    margin-inline: auto;
-    @media screen and (max-width: $sm) {
-      margin-top: rem(10);
-      font-size: rem(16); // 16px converted to rem
-    }
+  @media screen and (max-width: $sm) {
+    font-size: rem(30); // 30px converted to rem
   }
+}
+
+.text {
+  color: $light;
+  line-height: 1.5;
+  text-align: justify;
+  font-size: rem(20); // 16px converted to rem
+  // text-align: center;
+  margin-top: rem(20);
+  width: rem(900); // 500px converted to rem
+  max-width: 80%;
+  margin-inline: auto;
+
+  @media screen and (max-width: $sm) {
+    margin-top: rem(10);
+    font-size: rem(16); // 16px converted to rem
+  }
+}

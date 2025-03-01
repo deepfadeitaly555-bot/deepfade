@@ -24,46 +24,24 @@
   font-size: 3rem;
   padding: rem(50) rem(20); // 50px and 20px converted to rem
   font-weight: bold;
-  // color: #444;
+  background: linear-gradient(to right, $light, $gray);
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
   text-transform: uppercase;
   margin: 0;
-  text-align: center;
-  position: relative;
-  // padding: 0 0 1rem 0;
   width: 100%;
   text-align: center;
-  span {
-    background: linear-gradient(to right, $light, $gray);
-    color: transparent;
-    -webkit-background-clip: text;
-    background-clip: text;
-    padding: 0 1rem;
-    width: rem(150);
-    text-align: center;
-    @media (max-width: $sm) {
-      width: rem(80);
-    }
-  }
+  display: flex;
+  align-items: center;
 
   &::before,
   &::after {
-    content: "";
-    position: absolute;
-    top: 50%;
-    width: calc(44% - rem(150));
-    height: 1px;
-    background-color: gray;
-    @media (max-width: $sm) {
-      width: calc(44% - rem(100));
-    }
-  }
-
-  &::before {
-    left: 0;
-  }
-
-  &::after {
-    right: 0;
+    flex: 1;
+    content: '';
+    padding-top: 1px;
+    background: linear-gradient(to right, $light, $gray);
+    margin: 10px;
   }
 
   @media screen and (max-width: $sm) {
