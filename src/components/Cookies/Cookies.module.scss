@@ -2,7 +2,7 @@
 
 .cookies {
     background-color: #000000e8;
-    box-shadow: 0 0 rem(3) red, 0 0 rem(3) red;
+    box-shadow: 0 0 rem(3) $gray, 0 0 rem(3) $gray;
     color: $gray;
     font: 1em sans-serif;
     position: fixed;
@@ -11,9 +11,10 @@
     // transform: translate(-50%, -50%);
     z-index: 1000;
     width: max-content;
+    width: rem(500);
     max-width: 90%;
-    padding: rem(50) rem(20);
-    text-align: center;
+    padding: rem(20);
+    text-align: justify;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -21,20 +22,20 @@
     &_btn {
         background-color: $dark;
         margin-top: rem(20);
-        box-shadow: 0 0 rem(3) #e44f4f, 0 0 rem(3) #e44f4f;
+        box-shadow: 0 0 rem(2) $gray, 0 0 rem(2) $gray;
         border: none;
-        color: $light;
-        padding: rem(15) rem(30);
+        color: $gray-trans;
+        padding: rem(10) rem(20);
         margin-left: 1em;
         cursor: pointer;
         transition: background-color 0.3s ease;
-        font-size: large;
+        font-size: rem(16);
         font-weight: 600;
         border-radius: rem(5);
         border: 2px solid $dark;
         &:hover {
-            color: #2be02b;
-            box-shadow: 0 0 rem(3) #2be02b, 0 0 rem(3) #2be02b;
+            color: $light;
+            box-shadow: 0 0 rem(2) $light, 0 0 rem(2) $light;
         }
     }
 }
