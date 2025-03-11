@@ -65,7 +65,7 @@
     &_question {
       padding: rem(20) rem(10);
       opacity: 0.8;
-      text-align: justify;
+      text-align: left;
       font: {
         size: rem(20);
         weight: 600;
@@ -85,7 +85,7 @@
       padding: rem(30) rem(10);
       color: $gray;
       white-space: pre-wrap;
-      text-align: justify;
+      text-align: left;
       font: {
         size: rem(16);
         weight: 400;
