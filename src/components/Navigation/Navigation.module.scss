@@ -13,7 +13,7 @@
 
 .get_apointment {
   border: rem(1) solid $gray-trans;
-  border-radius: rem(10);
+  border-radius: rem(6) !important;
   background-color: transparent !important;
   text-decoration: none;
   padding: rem(5) rem(10);
@@ -38,13 +38,19 @@
   border-bottom-right-radius: rem(2);
   display: none;
   z-index: 1000;
+
   div {
-    width: calc(100% / 3) !important; 
+    width: calc(100% / 3) !important;
     text-align: center;
   }
+
   .nav_end_phone {
     text-align: right;
   }
+  .nav_start_phone {
+    text-align: left;
+  }
+
   @media (max-width: $lg) {
     display: flex;
   }
@@ -56,17 +62,14 @@
   }
 
   button {
-    width: rem(40);
-    height: rem(40);
-    border-radius: rem(10);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    font-size: rem(18);
-    border: none;
+    border: rem(1) solid $gray-trans;
+    border-radius: rem(6);
+    background-color: transparent !important;
+    text-decoration: none;
+    padding: rem(5) rem(10);
     color: $light;
-    background-color: #2e2d2d75;
+    font-weight: 400;
+    font-size: 12;
   }
 }
 

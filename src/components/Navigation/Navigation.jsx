@@ -67,9 +67,10 @@ const Navigation = () => {
   return (
     <div className="app">
       <div className={styles.nav_top}>
-        <div className="">
+        <div className={styles.nav_start_phone}>
           <button onClick={() => showNavList()}>
-            <AiOutlineMenu />
+            {/* <AiOutlineMenu /> */}
+            menu
           </button>
         </div>
         <div className="">
