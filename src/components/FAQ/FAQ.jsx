@@ -29,6 +29,11 @@ const FAQ = () => {
             answer: t("faq_answer_4")
         },
         {
+            id: 5,
+            question: t("faq_question_5"),
+            answer: t("faq_answer_5")
+        },
+        {
             id: 6,
             question: t("faq_question_6"),
             answer: t("faq_answer_6")
@@ -56,13 +61,13 @@ const FAQ = () => {
                         >
                             {item.question}
                         </h3>
-                        <p 
+                        <pre 
                             id={`answer-${item.id}`}
                             className={`${styles.faq_item_answer} ${activeId === item.id ? styles.active : ''}`}
                             aria-hidden={activeId !== item.id}
                         >
                             {item.answer}
-                        </p>
+                        </pre>
                     </div>
                 ))}
             </div>
