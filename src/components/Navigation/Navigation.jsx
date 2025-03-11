@@ -12,11 +12,11 @@ import { MdEmail, MdOutlineEmail } from "react-icons/md";
 
 const Navigation = () => {
   const [t, i18n] = useTranslation();
-  const [accounts,setAccounts] = useState({
-    whatsapp:'http://wa.me/393347345266',
-    facebook:'https://www.facebook.com/profile.php?id=61569447684913&locale=fr_FR',
-    email:'mailto:deepfadeitaly@gmail.com',
-    instagram:'https://www.instagram.com/deepfade_?igsh=c21xbmdhd3JrazFt'
+  const [accounts, setAccounts] = useState({
+    whatsapp: 'http://wa.me/393347345266',
+    facebook: 'https://www.facebook.com/profile.php?id=61569447684913&locale=fr_FR',
+    email: 'mailto:deepfadeitaly@gmail.com',
+    instagram: 'https://www.instagram.com/deepfade_?igsh=c21xbmdhd3JrazFt'
   })
   // const fetchAccounts = async () => {
   //   const res = await axios.get(`${siteUrl}/darkfade/social-media`)
@@ -54,7 +54,7 @@ const Navigation = () => {
     if (localStorage.getItem("language")) {
       const langs = ["en", "it"]
       if (!langs.includes(localStorage.getItem("language"))) {
-        localStorage.setItem("language", "it") 
+        localStorage.setItem("language", "it")
       }
       const lang = localStorage.getItem("language")
       i18n.changeLanguage(lang)
@@ -67,17 +67,26 @@ const Navigation = () => {
   return (
     <div className="app">
       <div className={styles.nav_top}>
-        <NavLink to={`/`} className={styles.nav_link_logo}>
-          <img
-            src="/deepfade.png"
-            alt="deepfade logo"
-            aria-label="deepfade logo"
-            className={styles.nav_top_logo}
-          />
-        </NavLink>
-        <button onClick={() => showNavList()}>
-          <AiOutlineMenu />
-        </button>
+        <div className="">
+          <button onClick={() => showNavList()}>
+            <AiOutlineMenu />
+          </button>
+        </div>
+        <div className="">
+          <NavLink to={`/`} className={styles.nav_link_logo}>
+            <img
+              src="/deepfade.png"
+              alt="deepfade logo"
+              aria-label="deepfade logo"
+              className={styles.nav_top_logo}
+            />
+          </NavLink>
+        </div>
+        <div className={styles.nav_end_phone}>
+          <NavLink to={`/`} className={styles.get_apointment}>
+            {t("reserve")}
+          </NavLink>
+        </div>
       </div>
       <div className={styles.navlist} id="navlist">
         <div className={styles.navlist_start}>

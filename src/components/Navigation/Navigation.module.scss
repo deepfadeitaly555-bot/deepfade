@@ -4,7 +4,24 @@
 .nav_link_logo {
   background-color: transparent !important;
   text-decoration: none;
+
+  img {
+    width: rem(60) !important;
+    height: rem(60) !important;
+  }
 }
+
+.get_apointment {
+  border: rem(1) solid $gray-trans;
+  border-radius: rem(10);
+  background-color: transparent !important;
+  text-decoration: none;
+  padding: rem(5) rem(10);
+  color: $light;
+  font-weight: 400;
+  font-size: 12;
+}
+
 .nav_top {
   position: fixed;
   top: 0;
@@ -15,22 +32,31 @@
   padding: 0 rem(30);
   // background-color: $dark-trans;
   background-color: $dark;
-  height: rem(60);
+  min-height: rem(105);
   box-shadow: 0 0 rem(2) $dark2;
   border-bottom-left-radius: rem(2);
   border-bottom-right-radius: rem(2);
   display: none;
   z-index: 1000;
+  div {
+    width: calc(100% / 3) !important; 
+    text-align: center;
+  }
+  .nav_end_phone {
+    text-align: right;
+  }
   @media (max-width: $lg) {
     display: flex;
   }
+
   img {
     width: rem(40);
     height: rem(40);
     filter: brightness(0.9);
   }
+
   button {
-    width: rem(50);
+    width: rem(40);
     height: rem(40);
     border-radius: rem(10);
     display: flex;
@@ -43,6 +69,7 @@
     background-color: #2e2d2d75;
   }
 }
+
 .navlist {
   position: fixed;
   top: 0;
@@ -60,8 +87,10 @@
   border-top-left-radius: $radius;
   border-bottom-left-radius: $radius;
   z-index: 1010;
+
   &_start {
     position: relative;
+
     button {
       position: absolute;
       top: rem(10);
@@ -79,16 +108,20 @@
       background-color: #2e2d2d75;
     }
   }
+
   &_middle_pages {
     list-style-type: none;
+
     font: {
       size: rem(20);
       weight: 500;
     }
+
     li {
       margin-bottom: rem(2);
       cursor: pointer;
     }
+
     a {
       color: $light;
       text-decoration: none;
@@ -96,8 +129,10 @@
       cursor: pointer;
       background-color: transparent !important;
     }
+
     .language {
       position: relative;
+
       ul {
         display: none;
         position: absolute;
@@ -105,6 +140,7 @@
         left: 0;
         list-style-type: none;
       }
+
       &:hover {
         ul {
           display: block;
@@ -112,19 +148,23 @@
       }
     }
   }
+
   &_end {
     display: flex;
     align-items: center;
     justify-content: center;
+
     ul {
       list-style-type: none;
       display: flex;
       justify-content: center;
+
       li {
         width: rem(30);
         height: rem(30);
         margin: rem(5);
         overflow: hidden;
+
         a {
           position: relative;
           color: $light;
@@ -139,6 +179,7 @@
     }
   }
 }
+
 .navlist_bg {
   position: fixed;
   top: 0;
@@ -149,40 +190,48 @@
   background-color: #000000e3;
   display: none;
 }
+
 #navlist {
   display: none;
 }
+
 .nav_start {
   width: 100%;
   height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
+
   img {
     width: rem(90);
     height: rem(90);
     filter: brightness(0.9);
   }
 }
+
 .nav_middle {
   width: 100%;
   height: 100%;
   position: relative;
+
   &_pages {
     list-style-type: none;
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+
     li {
       margin-bottom: rem(5);
       position: relative;
       // letter-spacing: rem(1.1);
       text-shadow: 0 0 rem(2) $dark2;
+
       font: {
         size: rem(16);
         weight: 500;
       }
+
       a {
         margin-inline: auto;
         color: $light;
@@ -192,6 +241,7 @@
         margin-bottom: rem(2);
         width: max-content;
         position: relative;
+
         .nav_link_bg {
           border-radius: rem(4);
           position: absolute;
@@ -203,12 +253,14 @@
           transition: width 0.3s ease-in-out;
           z-index: 1010;
         }
+
         &:hover {
           .nav_link_bg {
             width: 100%;
             height: 100%;
           }
         }
+
         .nav_link_text {
           z-index: 1011;
         }
@@ -222,12 +274,14 @@
           left: 50%;
           transform: translateX(-50%);
           display: none;
+
           li {
             text-align: center;
             cursor: pointer;
             margin: rem(5);
           }
         }
+
         &:hover {
           ul {
             display: block;
@@ -237,22 +291,26 @@
     }
   }
 }
+
 .nav_end {
   width: 100%;
   height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
+
   .socialMedia {
     display: flex;
     align-items: center;
     justify-content: center;
     list-style-type: none;
+
     li {
       width: rem(30);
       height: rem(30);
       margin: rem(5);
       overflow: hidden;
+
       a {
         position: relative;
         color: $light;
@@ -260,6 +318,7 @@
         height: 100%;
         display: block;
         font-size: rem(20);
+
         .socialMedia_icons1 {
           position: absolute;
           top: 50%;
@@ -267,6 +326,7 @@
           transform: translate(-50%, -50%);
           transition: top 0.3s ease-in-out;
         }
+
         .socialMedia_icons2 {
           position: absolute;
           top: -50%;
@@ -275,10 +335,12 @@
           transform: translate(-50%, -50%);
           transition: top 0.3s ease-in-out;
         }
+
         &:hover {
           .socialMedia_icons1 {
             top: -50%;
           }
+
           .socialMedia_icons2 {
             top: 50%;
           }
