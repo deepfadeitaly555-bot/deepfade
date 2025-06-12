@@ -66,6 +66,7 @@
       padding: rem(20) rem(10);
       opacity: 0.8;
       text-align: left;
+
       font: {
         size: rem(20);
         weight: 700;
@@ -85,14 +86,18 @@
       padding: rem(30) rem(10);
       color: $gray;
       white-space: pre-wrap;
-      text-align: left;
+      text-align: justify;
+
       font: {
-        size: rem(15);
+        size: rem(14);
         weight: 600;
       }
 
       @media (max-width: $sm) {
-        font-size: rem(14);
+        font: {
+          size: rem(13);
+          weight: 500;
+        }
       }
 
     }
